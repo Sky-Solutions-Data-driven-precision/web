@@ -1,5 +1,6 @@
 "use client"
 
+import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 import {
@@ -58,12 +59,16 @@ export default function CompliancePage() {
                 {t("compliance.hero.description")}
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
-                <Button size="lg" className="glow-border text-white hover:text-white">
-                  {t("compliance.hero.cta.primary")}
-                </Button>
-                <Button size="lg" variant="outline">
-                  {t("compliance.hero.cta.secondary")}
-                </Button>
+                <Link href="/contacto">
+                  <Button size="lg" className="glow-border text-white hover:text-white w-full sm:w-auto">
+                    {t("compliance.hero.cta.primary")}
+                  </Button>
+                </Link>
+                <Link href="/">
+                  <Button size="lg" variant="outline" className="w-full sm:w-auto">
+                    {t("compliance.hero.cta.secondary")}
+                  </Button>
+                </Link>
               </div>
             </div>
             <div className="relative">
@@ -274,9 +279,11 @@ export default function CompliancePage() {
             {t("compliance.cta.description")}
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button size="lg" className="glow-border text-white hover:text-white">
-              {t("compliance.cta.primary")}
-            </Button>
+            <Link href="/contacto">
+              <Button size="lg" className="glow-border text-white hover:text-white w-full sm:w-auto">
+                {t("compliance.cta.primary")}
+              </Button>
+            </Link>
             <Button
               size="lg"
               variant="outline"

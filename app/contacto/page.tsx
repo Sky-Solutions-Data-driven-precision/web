@@ -471,7 +471,7 @@ export default function ContactoPage() {
                     </a>
                   </Button>
                   <Button size="lg" variant="outline" asChild>
-                    <a href="https://wa.me/5491112345678" target="_blank" rel="noopener noreferrer">
+                    <a href="https://wa.me/5493385407541" target="_blank" rel="noopener noreferrer">
                       <Phone className="mr-2 h-4 w-4" />
                       {t('contact.form.cta.whatsapp')}
                     </a>

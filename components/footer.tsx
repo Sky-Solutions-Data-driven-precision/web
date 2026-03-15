@@ -4,7 +4,7 @@ import Link from "next/link"
 import Image from "next/image"
 import { useTheme } from "next-themes"
 import { useTranslations } from "@/hooks/use-translations"
-import { Facebook, Twitter, Instagram, Linkedin, Mail, Phone, MapPin } from "lucide-react"
+import { Facebook, Twitter, Instagram, Linkedin, Mail, MapPin } from "lucide-react"
 
 export function Footer() {
   const { resolvedTheme } = useTheme()
@@ -14,6 +14,7 @@ export function Footer() {
     <footer className="bg-background border-t border-border">
       <div className="container mx-auto px-4 py-12">
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+
           {/* Company Info */}
           <div className="space-y-4">
             <Image
@@ -59,6 +60,9 @@ export function Footer() {
               <Link href="/servicios/seguridad" className="block text-muted-foreground hover:text-primary">
                 {t("services.security.title")}
               </Link>
+              <Link href="/servicios/compliance" className="block text-muted-foreground hover:text-primary">
+                {t("services.compliance.title")}
+              </Link>
             </div>
           </div>
 
@@ -89,16 +93,13 @@ export function Footer() {
                 <Mail className="h-4 w-4" />
                 <span>{t("contact.info.email.value")}</span>
               </div>
-              {/* <div className="flex items-center space-x-2 text-muted-foreground">
-                <Phone className="h-4 w-4" />
-                <span>{t("contact.info.phone.value")}</span>
-              </div> */}
               <div className="flex items-center space-x-2 text-muted-foreground">
                 <MapPin className="h-4 w-4" />
                 <span>{t("contact.info.location.value")}</span>
               </div>
             </div>
           </div>
+
         </div>
 
         <div className="border-t border-border mt-8 pt-8 text-center text-muted-foreground">

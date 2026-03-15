@@ -200,7 +200,7 @@ const translations = {
         },
         phone: {
           label: "Teléfono",
-          value: "+54 11 1234-5678"
+          value: "+549 3385 407541"
         },
         location: {
           label: "Ubicación", 
@@ -222,7 +222,7 @@ const translations = {
         placeholders: {
           name: "Tu nombre completo",
           email: "tu@email.com",
-          phone: "+54 9 11 1234-5678",
+          phone: "+549 3385 407541",
           company: "Nombre de tu empresa",
           service: "Selecciona un servicio",
           message: "Cuéntanos sobre tu proyecto o consulta..."
@@ -673,7 +673,7 @@ const translations = {
         },
         phone: {
           label: "Phone",
-          value: "+54 11 1234-5678"
+          value: "+549 3385 407541"
         },
         location: {
           label: "Location",
@@ -695,7 +695,7 @@ const translations = {
         placeholders: {
           name: "Your full name",
           email: "your@email.com",
-          phone: "+54 9 11 1234-5678",
+          phone: "+549 3385 407541",
           company: "Your company name",
           service: "Select a service",
           message: "Tell us about your project or inquiry..."

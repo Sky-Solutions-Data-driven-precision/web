@@ -30,7 +30,7 @@ export function Header() {
     { key: "science", href: "/servicios/ciencia" },
     { key: "topography", href: "/servicios/topografia" },
     { key: "security", href: "/servicios/seguridad" },
-    { key: "compliance", href: "/servicios/habilitaciones" },
+    { key: "compliance", href: "/servicios/compliance" },
   ]
 
   return (
