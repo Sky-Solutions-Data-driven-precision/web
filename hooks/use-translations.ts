@@ -331,6 +331,146 @@ const translations = {
         }
       }
     },
+    compliance: {
+      hero: {
+        badge: "Servicios B2B · Para operadores RPA",
+        title: "Profesionalización operacional para tu empresa de drones",
+        description:
+          "Acompañamos a operadores y empresas que ya trabajan con drones en el camino hacia la certificación completa: MOE, CETA-RPA/RPAS, registros provinciales y piloto certificado disponible. Tu negocio, con respaldo normativo real.",
+        cta: {
+          primary: "Consulta sin cargo",
+          secondary: "Ver servicios",
+        },
+        imageAlt: "Operador profesional de drones revisando documentación de compliance aeronáutico",
+      },
+      positioning: {
+        headline:
+          "No somos tu competencia. Somos el respaldo que potencia tu operación.",
+        subheadline:
+          "Muchos operadores tienen el equipo, el cliente y la experiencia de vuelo. Lo que falta es el marco regulatorio que los habilita a escalar con seguridad jurídica. Ahí es donde entramos nosotros.",
+      },
+      services: {
+        title: "¿Qué podemos hacer por tu empresa?",
+        description:
+          "Servicios modulares que se adaptan a lo que necesitás: podés contratar uno solo o el paquete completo según el estado actual de tu operación.",
+        items: {
+          audit: {
+            title: "Diagnóstico de compliance",
+            description:
+              "Analizamos el estado regulatorio actual de tu operación: habilitaciones ANAC vigentes, registros faltantes, brechas respecto a la Resolución 550/2025 y normativas provinciales. Resultado: un informe claro con el camino a seguir.",
+          },
+          moe: {
+            title: "Redacción de MOE y SGR",
+            description:
+              "Elaboramos el Manual de Operaciones del Explotador (MOE) y el Sistema de Gestión de Riesgo (SGR) requeridos por ANAC para la categoría específica y el CETA-RPA/RPAS. Documentación técnica completa, adaptada a tus operaciones reales.",
+          },
+          ceta: {
+            title: "Gestión del CETA-RPA/RPAS",
+            description:
+              "Gestionamos el Certificado de Explotador de RPA/RPAS (CETA-RPA/RPAS) ante ANAC bajo el nuevo marco de la Resolución 550/2025. Nos encargamos de la tramitación completa: documentación, presentación y seguimiento hasta la aprobación.",
+          },
+          pilot: {
+            title: "Piloto certificado disponible",
+            description:
+              "¿Tenés el equipo y el cliente pero no el piloto habilitado por ANAC? Ponemos a disposición un piloto certificado por misión o contrato. Ideal para empresas que necesitan acreditar piloto certificado ante sus clientes corporativos.",
+          },
+          registry: {
+            title: "Inscripciones en registros provinciales",
+            description:
+              "Gestionamos la inscripción en registros provinciales específicos, como la subcategoría RPA del Registro de Aplicadores Aéreos de Córdoba (Ministerio de Bioagroindustria), requerida para operaciones de aplicación fitosanitaria.",
+          },
+        },
+      },
+      clients: {
+        title: "¿Tu empresa se identifica?",
+        description:
+          "Trabajamos con distintos perfiles de operadores. Si alguno de estos escenarios te resulta familiar, podemos ayudarte.",
+        profiles: {
+          agro: {
+            title: "Empresas agropecuarias con drones",
+            description:
+              "Contratistas o productores que incorporaron drones a su operación pero no completaron el circuito regulatorio.",
+            needs: [
+              "Operan sin CETA-RPA/RPAS vigente",
+              "Necesitan inscripción provincial para aplicaciones",
+              "Quieren facturar servicios a terceros legalmente",
+              "Requieren Operario de Fitosanitarios acreditado",
+            ],
+          },
+          inspection: {
+            title: "Prestadores de inspecciones o relevamientos",
+            description:
+              "Empresas de topografía, inspección industrial o energías renovables que sumaron drones a su portfolio.",
+            needs: [
+              "Clientes corporativos exigen piloto certificado ANAC",
+              "Necesitan MOE para operar en categoría específica",
+              "Quieren respaldo documental ante licitaciones",
+              "Requieren figura de explotador habilitado",
+            ],
+          },
+          media: {
+            title: "Productoras y operadores audiovisuales",
+            description:
+              "Productoras o freelancers que usan drones para audiovisual comercial y necesitan regularizar para trabajar con marcas o en eventos.",
+            needs: [
+              "Contratos con marcas exigen habilitación formal",
+              "Operaciones en zonas urbanas o restringidas",
+              "Necesitan seguro aeronáutico coherente con el marco",
+              "Quieren operar con tranquilidad legal",
+            ],
+          },
+        },
+      },
+      process: {
+        title: "Cómo trabajamos",
+        description:
+          "Un proceso claro, sin vueltas, con foco en que tu operación quede habilitada en el menor tiempo posible.",
+        steps: {
+          diagnosis: {
+            title: "Diagnóstico inicial",
+            description:
+              "Relevamos el estado actual de tu empresa: equipos, habilitaciones, tipo de operaciones y clientes objetivo.",
+          },
+          planning: {
+            title: "Plan de regularización",
+            description:
+              "Definimos qué trámites necesitás, en qué orden y con qué tiempos, según tus prioridades de negocio.",
+          },
+          execution: {
+            title: "Ejecución",
+            description:
+              "Redactamos la documentación, gestionamos los trámites y coordinamos cada paso ante ANAC y las autoridades provinciales.",
+          },
+          followup: {
+            title: "Acompañamiento continuo",
+            description:
+              "Una vez habilitado, seguimos disponibles para actualizaciones normativas, renovaciones y consultas operacionales.",
+          },
+        },
+      },
+      pilot: {
+        title: "Piloto responsable verificable",
+        role: "Piloto RPA certificado ANAC · Responsable operacional de Sky Solutions",
+        badge: {
+          anac: "Certificado ANAC",
+          cma: "CMA vigente",
+          license: "Licencia de piloto",
+        },
+        verify: {
+          label: "Verificá la habilitación en tiempo real en el portal oficial de ANAC",
+          cta: "Verificar en ANAC",
+        },
+        disclaimer:
+          "La verificación abre el portal público de consultas de ANAC. La información mostrada es la habilitación oficial vigente al momento de la consulta.",
+      },
+      cta: {
+        title: "¿Empezamos?",
+        description:
+          "Una consulta inicial sin cargo para entender tu situación y decirte exactamente qué necesitás. Sin compromisos.",
+        primary: "Consulta sin cargo",
+        secondary: "Escribinos por WhatsApp",
+      },
+    },
   },
   en: {
     nav: {
@@ -659,6 +799,145 @@ const translations = {
           description: "Full compliance with Argentine and Latin American regulations for drone operations."
         }
       }
+    },
+    compliance: {
+      hero: {
+        badge: "B2B Services · For RPA Operators",
+        title: "Operational professionalization for your drone company",
+        description:
+          "We support operators and companies that already work with drones on the path to full certification: MOE, CETA-RPA/RPAS, provincial registries and a certified pilot available. Your business, with real regulatory backing.",
+        cta: {
+          primary: "Free consultation",
+          secondary: "View services",
+        },
+        imageAlt: "Professional drone operator reviewing aeronautical compliance documentation",
+      },
+      positioning: {
+        headline: "We are not your competition. We are the backbone that powers your operation.",
+        subheadline:
+          "Many operators have the equipment, the client and the flight experience. What's missing is the regulatory framework that allows them to scale with legal certainty. That's where we come in.",
+      },
+      services: {
+        title: "What can we do for your company?",
+        description:
+          "Modular services that adapt to your needs: you can hire just one or the full package depending on the current state of your operation.",
+        items: {
+          audit: {
+            title: "Compliance diagnosis",
+            description:
+              "We analyze the current regulatory status of your operation: active ANAC authorizations, missing registrations, gaps with Resolution 550/2025 and provincial regulations. Result: a clear report with the path forward.",
+          },
+          moe: {
+            title: "MOE and SGR drafting",
+            description:
+              "We prepare the Operator's Operations Manual (MOE) and the Risk Management System (SGR) required by ANAC for the specific category and the CETA-RPA/RPAS. Complete technical documentation, tailored to your actual operations.",
+          },
+          ceta: {
+            title: "CETA-RPA/RPAS management",
+            description:
+              "We manage the RPA/RPAS Operator Certificate (CETA-RPA/RPAS) with ANAC under the new framework of Resolution 550/2025. We handle the full process: documentation, submission and follow-up through to approval.",
+          },
+          pilot: {
+            title: "Certified pilot available",
+            description:
+              "Do you have the equipment and the client but not an ANAC-licensed pilot? We provide a certified pilot per mission or contract. Ideal for companies that need to certify a licensed pilot to their corporate clients.",
+          },
+          registry: {
+            title: "Provincial registry enrollments",
+            description:
+              "We manage enrollment in specific provincial registries, such as the RPA subcategory of Córdoba's Aerial Applicators Registry (Ministry of Bioindustry), required for phytosanitary application operations.",
+          },
+        },
+      },
+      clients: {
+        title: "Does your company fit?",
+        description:
+          "We work with different operator profiles. If any of these scenarios sound familiar, we can help.",
+        profiles: {
+          agro: {
+            title: "Agricultural companies with drones",
+            description:
+              "Contractors or producers who incorporated drones into their operation but have not completed the regulatory process.",
+            needs: [
+              "Operating without a valid CETA-RPA/RPAS",
+              "Need provincial registration for applications",
+              "Want to legally invoice services to third parties",
+              "Require an accredited Phytosanitary Operator",
+            ],
+          },
+          inspection: {
+            title: "Inspection or survey providers",
+            description:
+              "Topography, industrial inspection or renewable energy companies that added drones to their portfolio.",
+            needs: [
+              "Corporate clients require ANAC-certified pilot",
+              "Need MOE to operate in specific category",
+              "Want documentary backing for tenders",
+              "Require a licensed operator figure",
+            ],
+          },
+          media: {
+            title: "Production companies and audiovisual operators",
+            description:
+              "Production companies or freelancers who use drones for commercial audiovisual work and need to regularize to work with brands or at events.",
+            needs: [
+              "Brand contracts require formal authorization",
+              "Operations in urban or restricted areas",
+              "Need aeronautical insurance consistent with the framework",
+              "Want to operate with legal peace of mind",
+            ],
+          },
+        },
+      },
+      process: {
+        title: "How we work",
+        description:
+          "A clear, straightforward process focused on getting your operation authorized in the shortest possible time.",
+        steps: {
+          diagnosis: {
+            title: "Initial diagnosis",
+            description:
+              "We assess the current state of your company: equipment, authorizations, type of operations and target clients.",
+          },
+          planning: {
+            title: "Regularization plan",
+            description:
+              "We define which procedures you need, in what order and with what timelines, according to your business priorities.",
+          },
+          execution: {
+            title: "Execution",
+            description:
+              "We draft the documentation, manage the procedures and coordinate each step with ANAC and provincial authorities.",
+          },
+          followup: {
+            title: "Ongoing support",
+            description:
+              "Once authorized, we remain available for regulatory updates, renewals and operational queries.",
+          },
+        },
+      },
+      pilot: {
+        title: "Verifiable responsible pilot",
+        role: "ANAC certified RPA pilot · Sky Solutions operational officer",
+        badge: {
+          anac: "ANAC Certified",
+          cma: "Valid CMA",
+          license: "Pilot license",
+        },
+        verify: {
+          label: "Verify the authorization in real time on the official ANAC portal",
+          cta: "Verify at ANAC",
+        },
+        disclaimer:
+          "Verification opens the ANAC public inquiry portal. The information shown is the official authorization valid at the time of consultation.",
+      },
+      cta: {
+        title: "Shall we get started?",
+        description:
+          "A free initial consultation to understand your situation and tell you exactly what you need. No strings attached.",
+        primary: "Free consultation",
+        secondary: "Message us on WhatsApp",
+      },
     },
   },
 }
