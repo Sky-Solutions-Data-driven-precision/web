@@ -52,8 +52,9 @@ const translations = {
         description: "Vigilancia perimetral y monitoreo de instalaciones críticas",
       },
       compliance: {
-        title: "Habilitaciones y Certificaciones",
-        description: "Profesionalización operacional para operadores de drones",
+        badge: "Servicios B2B · Para operadores RPA",
+        title: "Habilitaciones y certificaciones para tu empresa de drones",
+        description: "¿Operás drones pero no tenés el circuito regulatorio completo? MOE, CETA-RPA/RPAS, registros provinciales y piloto certificado disponible. Tu operación, con respaldo normativo real.",
       },
     },
     stats: {
@@ -525,8 +526,9 @@ const translations = {
         description: "Perimeter surveillance and critical facility monitoring",
       },
       compliance: {
-        title: "Certifications & Compliance",
-        description: "Operational professionalization for drone operators",
+        badge: "B2B Services · For RPA Operators",
+        title: "Authorizations and certifications for your drone company",
+        description: "Do you operate drones but lack full regulatory compliance? MOE, CETA-RPA/RPAS, provincial registries and a certified pilot available. Your operation, with real regulatory backing.",
       },
     },
     stats: {
