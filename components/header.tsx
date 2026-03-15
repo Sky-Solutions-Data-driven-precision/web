@@ -1,8 +1,9 @@
 "use client"
 
-import { useState } from "react"
+import { useState, useEffect } from "react"
 import Link from "next/link"
 import Image from "next/image"
+import { usePathname } from "next/navigation"
 import { Button } from "@/components/ui/button"
 import { ThemeToggle } from "@/components/theme-toggle"
 import { LanguageToggle } from "@/components/language-toggle"
@@ -15,6 +16,13 @@ export function Header() {
   const [isServicesOpen, setIsServicesOpen] = useState(false)
   const { resolvedTheme } = useTheme()
   const { t } = useTranslations()
+  const pathname = usePathname()
+
+  // Cierra el menú mobile cada vez que cambia la ruta
+  useEffect(() => {
+    setIsMenuOpen(false)
+    setIsServicesOpen(false)
+  }, [pathname])
 
   const services = [
     { key: "agriculture", href: "/servicios/agricultura" },
@@ -22,15 +30,17 @@ export function Header() {
     { key: "science", href: "/servicios/ciencia" },
     { key: "topography", href: "/servicios/topografia" },
     { key: "security", href: "/servicios/seguridad" },
+    { key: "compliance", href: "/servicios/habilitaciones" },
   ]
 
   return (
     <header className="fixed top-0 w-full z-50 bg-background/80 backdrop-blur-md border-b border-border">
       <div className="container mx-auto px-4">
         <div className="flex items-center justify-between h-16">
+
           {/* Logo */}
           <Link href="/" className="flex items-center space-x-2">
-           <Image
+            <Image
               src={resolvedTheme === "light" ? "/images/logo-light.png" : "/images/logo-dark.png"}
               alt="Sky Solutions"
               width={180}
@@ -49,10 +59,7 @@ export function Header() {
             <div
               className="relative"
               onMouseEnter={() => setIsServicesOpen(true)}
-              onMouseLeave={() => {
-                // Agregar un pequeño delay para evitar que se cierre inmediatamente
-                setTimeout(() => setIsServicesOpen(false), 100)
-              }}
+              onMouseLeave={() => setTimeout(() => setIsServicesOpen(false), 100)}
             >
               <button className="flex items-center space-x-1 text-foreground hover:text-primary transition-colors font-medium">
                 <span>{t("nav.services")}</span>
@@ -60,7 +67,7 @@ export function Header() {
               </button>
 
               {isServicesOpen && (
-                <div 
+                <div
                   className="absolute top-full left-0 mt-0 w-64 bg-background border border-border rounded-lg shadow-lg py-2"
                   onMouseEnter={() => setIsServicesOpen(true)}
                   onMouseLeave={() => setIsServicesOpen(false)}
@@ -95,7 +102,12 @@ export function Header() {
             <ThemeToggle />
 
             {/* Mobile menu button */}
-            <Button variant="ghost" size="icon" className="lg:hidden" onClick={() => setIsMenuOpen(!isMenuOpen)}>
+            <Button
+              variant="ghost"
+              size="icon"
+              className="lg:hidden"
+              onClick={() => setIsMenuOpen(!isMenuOpen)}
+            >
               {isMenuOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
             </Button>
           </div>
@@ -137,6 +149,14 @@ export function Header() {
           </div>
         )}
       </div>
+
+      {/* Overlay para cerrar el menú mobile al tocar fuera */}
+      {isMenuOpen && (
+        <div
+          className="fixed inset-0 z-[-1] lg:hidden"
+          onClick={() => setIsMenuOpen(false)}
+        />
+      )}
     </header>
   )
 }

@@ -51,6 +51,10 @@ const translations = {
         title: "Seguridad y Monitoreo",
         description: "Vigilancia perimetral y monitoreo de instalaciones críticas",
       },
+      compliance: {
+        title: "Habilitaciones y Certificaciones",
+        description: "Profesionalización operacional para operadores de drones",
+      },
     },
     stats: {
       certificacion: "Certificados por ANAC",
@@ -519,6 +523,10 @@ const translations = {
       security: {
         title: "Security & Monitoring",
         description: "Perimeter surveillance and critical facility monitoring",
+      },
+      compliance: {
+        title: "Certifications & Compliance",
+        description: "Operational professionalization for drone operators",
       },
     },
     stats: {
