@@ -16,6 +16,7 @@ import {
   BookOpen,
   ExternalLink,
   BadgeCheck,
+  RefreshCw,
 } from "lucide-react"
 import { useTranslations } from "@/hooks/use-translations"
 
@@ -26,17 +27,18 @@ export default function CompliancePage() {
   const { t } = useTranslations()
 
   const services = [
-    { icon: ClipboardList, key: "audit" },
-    { icon: FileText, key: "moe" },
-    { icon: Award, key: "ceta" },
-    { icon: Users, key: "pilot" },
-    { icon: Shield, key: "registry" },
+    { icon: ClipboardList, key: "audit",    tag: null },
+    { icon: FileText,      key: "moe",      tag: null },
+    { icon: Award,         key: "ceta",     tag: null },
+    { icon: Users,         key: "pilot",    tag: "Pilot-as-a-Service" },
+    { icon: Shield,        key: "registry", tag: null },
+    { icon: RefreshCw,     key: "renewals", tag: null },
   ]
 
   const clientProfiles = [
-    { icon: Building2, key: "agro" },
+    { icon: Building2, key: "agro"       },
     { icon: Handshake, key: "inspection" },
-    { icon: BookOpen, key: "media" },
+    { icon: BookOpen,  key: "media"      },
   ]
 
   const steps = ["diagnosis", "planning", "execution", "followup"]
@@ -49,9 +51,16 @@ export default function CompliancePage() {
         <div className="container mx-auto px-4">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
-              <div className="inline-block bg-primary/10 text-primary text-sm font-semibold px-4 py-1.5 rounded-full mb-6 border border-primary/20">
-                {t("compliance.hero.badge")}
+              {/* Dos badges: concepto ES e EN */}
+              <div className="flex flex-wrap gap-2 mb-6">
+                <div className="inline-block bg-primary/10 text-primary text-sm font-semibold px-4 py-1.5 rounded-full border border-primary/20">
+                  {t("compliance.hero.badge")}
+                </div>
+                <div className="inline-block bg-primary/5 text-primary/70 text-sm font-medium px-4 py-1.5 rounded-full border border-primary/10">
+                  UAS Compliance Services
+                </div>
               </div>
+
               <h1 className="text-4xl md:text-5xl font-bold mb-6">
                 {t("compliance.hero.title")}
               </h1>
@@ -98,7 +107,7 @@ export default function CompliancePage() {
         </div>
       </section>
 
-      {/* Services */}
+      {/* Services — 6 cards en grid 2x3 */}
       <section className="py-20">
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
@@ -110,8 +119,16 @@ export default function CompliancePage() {
             </p>
           </div>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {services.map(({ icon: Icon, key }) => (
-              <Card key={key} className="hover:shadow-lg transition-shadow border-border">
+            {services.map(({ icon: Icon, key, tag }) => (
+              <Card key={key} className="hover:shadow-lg transition-shadow border-border relative">
+                {/* Tag opcional (Pilot-as-a-Service) */}
+                {tag && (
+                  <div className="absolute top-4 right-4">
+                    <span className="inline-block bg-primary text-primary-foreground text-[10px] font-bold px-2.5 py-1 rounded-full tracking-wide">
+                      {tag}
+                    </span>
+                  </div>
+                )}
                 <CardHeader>
                   <div className="w-14 h-14 bg-primary/10 rounded-xl flex items-center justify-center mb-4">
                     <Icon className="h-7 w-7 text-primary" />
@@ -166,6 +183,9 @@ export default function CompliancePage() {
                   <span className="inline-flex items-center gap-1.5 bg-primary/10 text-primary text-xs font-medium px-3 py-1 rounded-full border border-primary/20">
                     <CheckCircle className="h-3.5 w-3.5" />
                     {t("compliance.pilot.badge.license")}
+                  </span>
+                  <span className="inline-flex items-center gap-1.5 bg-primary text-primary-foreground text-xs font-bold px-3 py-1 rounded-full">
+                    Pilot-as-a-Service
                   </span>
                 </div>
               </div>

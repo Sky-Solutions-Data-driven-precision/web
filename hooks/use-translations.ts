@@ -53,7 +53,7 @@ const translations = {
       },
       compliance: {
         badge: "Servicios B2B · Para operadores RPA",
-        title: "Habilitaciones y certificaciones para tu empresa de drones",
+        title: "Consultoría de compliance aeronáutico",
         description: "¿Operás drones pero no tenés el circuito regulatorio completo? MOE, CETA-RPA/RPAS, registros provinciales y piloto certificado disponible. Tu operación, con respaldo normativo real.",
       },
     },
@@ -384,6 +384,11 @@ const translations = {
             description:
               "Gestionamos la inscripción en registros provinciales específicos, como la subcategoría RPA del Registro de Aplicadores Aéreos de Córdoba (Ministerio de Bioagroindustria), requerida para operaciones de aplicación fitosanitaria.",
           },
+          renewals: {
+            title: "Renovaciones y actualizaciones normativas",
+            description:
+              "Seguimiento de vencimientos de habilitaciones, CMA, registros y documentación. Te avisamos antes de que expire algo y gestionamos la renovación para que tu operación nunca quede fuera de compliance.",
+          },
         },
       },
       clients: {
@@ -527,7 +532,7 @@ const translations = {
       },
       compliance: {
         badge: "B2B Services · For RPA Operators",
-        title: "Authorizations and certifications for your drone company",
+        title: "UAS Compliance Services",
         description: "Do you operate drones but lack full regulatory compliance? MOE, CETA-RPA/RPAS, provincial registries and a certified pilot available. Your operation, with real regulatory backing.",
       },
     },
@@ -856,6 +861,11 @@ const translations = {
             title: "Provincial registry enrollments",
             description:
               "We manage enrollment in specific provincial registries, such as the RPA subcategory of Córdoba's Aerial Applicators Registry (Ministry of Bioindustry), required for phytosanitary application operations.",
+          },
+          renewals: {
+            title: "Renewals and regulatory updates",
+            description:
+              "We track expiration dates for authorizations, CMA, registrations and documentation. We alert you before anything lapses and manage the renewal so your operation stays fully compliant.",
           },
         },
       },
