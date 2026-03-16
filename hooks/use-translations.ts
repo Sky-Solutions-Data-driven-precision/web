@@ -350,7 +350,7 @@ const translations = {
       },
       positioning: {
         headline:
-          "No somos tu competencia. Somos el respaldo que potencia tu operación.",
+          "Aliados a tu crecimiento. Somos el respaldo que potencia tu operación.",
         subheadline:
           "Muchos operadores tienen el equipo, el cliente y la experiencia de vuelo. Lo que falta es el marco regulatorio que los habilita a escalar con seguridad jurídica. Ahí es donde entramos nosotros.",
       },
@@ -828,7 +828,7 @@ const translations = {
         imageAlt: "Professional drone operator reviewing aeronautical compliance documentation",
       },
       positioning: {
-        headline: "We are not your competition. We are the backbone that powers your operation.",
+        headline: "Partners in your growth. We are the backbone that powers your operation.",
         subheadline:
           "Many operators have the equipment, the client and the flight experience. What's missing is the regulatory framework that allows them to scale with legal certainty. That's where we come in.",
       },
