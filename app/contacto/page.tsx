@@ -117,7 +117,7 @@ export default function ContactoPage() {
           '_autoresponse': true,  // Boolean, no string
           '_autoresponse_subject': 'Hemos recibido tu consulta - Sky Solutions',
           '_autoresponse_from': 'info@skysolutions.com.ar',
-          '_autoresponse_message': `Hola ${formData.name},\n\nGracias por contactar a Sky Solutions. Hemos recibido tu consulta sobre ${services.find(s => s.value === formData.service)?.label || 'nuestros servicios'} y nos pondremos en contacto contigo dentro de las próximas 24 horas.\n\nSaludos,\nEquipo Sky Solutions\ninfo@skysolutions.com.ar`,
+          '_autoresponse_message': `Hola ${formData.name},\n\nGracias por contactar a Sky Solutions. Hemos recibido tu consulta sobre ${services.find(s => s.value === formData.service)?.label || 'nuestros servicios'} y nos pondremos en contacto contigo a la brevedad.\n\nSaludos,\nEquipo Sky Solutions\ninfo@skysolutions.com.ar`,
           
           // Metadatos útiles
           'source': 'Website Contact Form',

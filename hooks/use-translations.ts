@@ -251,7 +251,7 @@ const translations = {
           title: "¡Mensaje Enviado Exitosamente!",
           description: "Gracias por contactarnos. Hemos recibido tu consulta y nos pondremos en contacto contigo pronto.",
           responseTime: "Tiempo de respuesta",
-          responsePromise: "Responderemos dentro de las próximas 24 horas en días hábiles.",
+          responsePromise: "Nos pondremos en contacto contigo a la brevedad en días hábiles.",
           autoResponse: "También recibirás una confirmación automática en tu email.",
           actions: {
             sendAnother: "Enviar Otro Mensaje",
@@ -270,9 +270,9 @@ const translations = {
         },
         guarantee: {
           title: "Respuesta Garantizada",
-          description: "Respondemos todos los mensajes dentro de las 24 horas en días hábiles. Para urgencias, llámanos directamente."
+          description: "Respondemos todos los mensajes en días hábiles. Para urgencias, llámanos directamente."
         },
-        footer: "* Campos obligatorios. Responderemos en menos de 24 horas."
+        footer: "* Campos obligatorios. Te responderemos a la brevedad."
       }
     },
     notFound: {
@@ -730,7 +730,7 @@ const translations = {
           title: "Message Sent Successfully!",
           description: "Thank you for contacting us. We have received your inquiry and will get in touch with you soon.",
           responseTime: "Response time",
-          responsePromise: "We will respond within the next 24 hours on business days.",
+          responsePromise: "We will get in touch with you shortly on business days.",
           autoResponse: "You will also receive an automatic confirmation in your email.",
           actions: {
             sendAnother: "Send Another Message",
@@ -749,9 +749,9 @@ const translations = {
         },
         guarantee: {
           title: "Response Guaranteed",
-          description: "We respond to all messages within 24 hours on business days. For emergencies, call us directly."
+          description: "We respond to all messages on business days. For emergencies, call us directly."
         },
-        footer: "* Required fields. We will respond in less than 24 hours."
+        footer: "* Required fields. We will respond shortly."
       }
     },
     notFound: {
