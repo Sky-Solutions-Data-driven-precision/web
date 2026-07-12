@@ -6,6 +6,7 @@ export const blogSlugs = [
   'anac-regulacion-drone',
   'nueva-regulacion-drones-2025',
   'cordoba-regula-drones-agropecuarios-2026',
+  'normativa-drones-argentina-2026-resoluciones-anac-mayo',
 ]
 
 export function getBlogSlugs() {
