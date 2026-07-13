@@ -149,6 +149,14 @@ const translations = {
       latest: {
         title: "Últimos Artículos"
       },
+      highlights: {
+        eyebrow: "Desde el blog",
+        title: "Lo último en drones profesionales",
+        subtitle: "Novedades regulatorias, casos y tendencias del sector. Desplazá para explorar.",
+        viewAll: "Ver todas las notas",
+        read: "Leer nota",
+        scrollHint: "Desplazá"
+      },
       results: {
         title: "Resultados",
         showing: "Mostrando",
@@ -627,6 +635,14 @@ const translations = {
       },
       latest: {
         title: "Latest Articles"
+      },
+      highlights: {
+        eyebrow: "From the blog",
+        title: "The latest in professional drones",
+        subtitle: "Regulatory updates, case studies and industry trends. Scroll to explore.",
+        viewAll: "View all posts",
+        read: "Read post",
+        scrollHint: "Scroll"
       },
       results: {
         title: "Results",
