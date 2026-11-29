@@ -4,6 +4,30 @@ import matter from 'gray-matter'
 import { marked } from 'marked'
 
 const postsDirectory = path.join(process.cwd(), 'content/posts')
+const publicDirectory = path.join(process.cwd(), 'public')
+const DEFAULT_POST_IMAGE = '/images/drone-blog.jpg'
+
+// Fecha de hoy (YYYY-MM-DD) en hora de Argentina.
+function todayInArgentina(): string {
+  return new Intl.DateTimeFormat('en-CA', {
+    timeZone: 'America/Argentina/Buenos_Aires',
+  }).format(new Date())
+}
+
+// Un post con fecha futura queda programado: no se publica hasta ese día.
+// BLOG_PREVIEW=1 muestra también los programados (útil en desarrollo).
+export function isPublished(date: string | undefined): boolean {
+  if (process.env.BLOG_PREVIEW === '1') return true
+  if (!date) return true
+  return date.slice(0, 10) <= todayInArgentina()
+}
+
+// Si la imagen del post todavía no está en /public, usa la imagen por defecto.
+function resolveImage(image: unknown): string {
+  if (typeof image !== 'string' || !image) return DEFAULT_POST_IMAGE
+  if (/^https?:\/\//.test(image)) return image
+  return fs.existsSync(path.join(publicDirectory, image)) ? image : DEFAULT_POST_IMAGE
+}
 
 export interface BlogPost {
   slug: string
@@ -46,8 +70,10 @@ export function getAllPosts(): BlogPost[] {
         slug,
         content: htmlContent,
         ...data,
+        image: resolveImage(data.image),
       } as BlogPost
     })
+    .filter((post) => isPublished(post.date))
 
   return allPostsData.sort((a, b) => (a.date < b.date ? 1 : -1))
 }
@@ -65,6 +91,9 @@ export function getPostBySlug(slug: string): BlogPost | null {
 
     const fileContents = fs.readFileSync(fullPath, 'utf8')
     const { data, content } = matter(fileContents)
+    if (!isPublished(data.date)) {
+      return null
+    }
 
     // Convertir Markdown a HTML
     const htmlContent = marked(content)
@@ -73,6 +102,7 @@ export function getPostBySlug(slug: string): BlogPost | null {
       slug,
       content: htmlContent,
       ...data,
+      image: resolveImage(data.image),
     } as BlogPost
   } catch (error) {
     console.error('Error reading post:', error)
@@ -85,8 +115,5 @@ export function getAllSlugs(): string[] {
     return []
   }
 
-  const fileNames = fs.readdirSync(postsDirectory)
-  return fileNames
-    .filter((fileName) => fileName.endsWith('.md'))
-    .map((fileName) => fileName.replace(/\.md$/, ''))
+  return getAllPosts().map((post) => post.slug)
 }
