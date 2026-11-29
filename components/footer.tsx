@@ -60,6 +60,9 @@ export function Footer() {
               <Link href="/servicios/seguridad" className="block text-muted-foreground hover:text-primary">
                 {t("services.security.title")}
               </Link>
+              <Link href="/servicios/soluciones-a-medida" className="block text-muted-foreground hover:text-primary">
+                {t("services.custom.title")}
+              </Link>
               <Link href="/servicios/compliance" className="block text-muted-foreground hover:text-primary">
                 {t("services.compliance.title")}
               </Link>

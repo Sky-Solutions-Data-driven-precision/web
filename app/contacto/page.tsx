@@ -45,6 +45,7 @@ export default function ContactoPage() {
     { value: "topografia", label: t('contact.form.services.topography') },
     { value: "seguridad", label: t('contact.form.services.security') },
     { value: "ciencia", label: t('contact.form.services.science') },
+    { value: "soluciones-a-medida", label: t('contact.form.services.custom') },
     { value: "otro", label: t('contact.form.services.other') }
   ]
 

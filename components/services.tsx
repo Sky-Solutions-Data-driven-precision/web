@@ -2,7 +2,7 @@
 
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 import { Button } from "@/components/ui/button"
-import { Wheat, Leaf, Wind, Microscope, Map, Shield, BadgeCheck, ArrowRight, FileText, Award, Users } from "lucide-react"
+import { Wheat, Leaf, Wind, Microscope, Map, Shield, BadgeCheck, ArrowRight, FileText, Award, Users, Puzzle, Plane, Building2, Truck } from "lucide-react"
 import { useTranslations } from "@/hooks/use-translations"
 import Link from "next/link"
 
@@ -105,6 +105,12 @@ export function Services() {
     { icon: Users,    key: "pilot" },
   ]
 
+  const customHighlights = [
+    { icon: Plane,     key: "models.own"              },
+    { icon: Building2, key: "models.client"           },
+    { icon: Truck,     key: "services.items.logistics" },
+  ]
+
   return (
     <section id="services-section" className="py-20 relative">
       <div className="absolute inset-0 bg-gradient-to-b from-slate-50/50 to-white dark:from-slate-900/50 dark:to-background" />
@@ -190,6 +196,63 @@ export function Services() {
               </Card>
             )
           })}
+        </div>
+
+        {/* Separador soluciones a medida */}
+        <div className="flex items-center justify-center mb-10">
+          <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent" />
+          <span className="px-4 text-sm text-muted-foreground font-medium">Proyectos especiales</span>
+          <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent" />
+        </div>
+
+        {/* Card soluciones a medida */}
+        <div className="relative rounded-2xl border-2 border-cyan-500/30 bg-gradient-to-br from-cyan-500/5 via-primary/5 to-cyan-500/5 p-8 md:p-10 overflow-hidden group hover:border-cyan-500/60 hover:shadow-2xl hover:shadow-cyan-500/10 transition-all duration-500 mb-12">
+          <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-cyan-500/40 to-transparent" />
+          <div className="absolute -top-10 -left-10 w-40 h-40 bg-cyan-500/10 rounded-full blur-2xl group-hover:bg-cyan-500/20 transition-colors duration-500" />
+
+          <div className="relative grid lg:grid-cols-2 gap-8 items-center">
+            {/* Highlights */}
+            <div className="space-y-3 order-2 lg:order-1">
+              {customHighlights.map(({ icon: Icon, key }) => (
+                <div
+                  key={key}
+                  className="flex items-start gap-4 p-4 rounded-xl bg-background/60 border border-border/60 backdrop-blur-sm hover:border-cyan-500/30 transition-colors duration-300"
+                >
+                  <div className="w-10 h-10 bg-gradient-to-br from-cyan-500/20 to-primary/10 rounded-lg flex items-center justify-center flex-shrink-0">
+                    <Icon className="h-5 w-5 text-cyan-600" />
+                  </div>
+                  <div>
+                    <p className="font-semibold text-sm text-foreground">
+                      {t(`custom.${key}.title`)}
+                    </p>
+                    <p className="text-xs text-muted-foreground mt-0.5 leading-relaxed line-clamp-2">
+                      {t(`custom.${key}.description`)}
+                    </p>
+                  </div>
+                </div>
+              ))}
+            </div>
+
+            {/* Texto */}
+            <div className="order-1 lg:order-2">
+              <div className="inline-flex items-center gap-2 bg-cyan-500/10 text-cyan-700 dark:text-cyan-400 text-xs font-semibold px-3 py-1.5 rounded-full mb-5 border border-cyan-500/20">
+                <Puzzle className="h-3.5 w-3.5" />
+                {t("services.custom.badge")}
+              </div>
+              <h3 className="text-2xl md:text-3xl font-bold mb-3 group-hover:text-primary transition-colors duration-300">
+                {t("services.custom.title")}
+              </h3>
+              <p className="text-muted-foreground leading-relaxed mb-6">
+                {t("services.custom.description")}
+              </p>
+              <Link href="/servicios/soluciones-a-medida">
+                <Button size="lg" className="glow-border text-white hover:text-white inline-flex items-center gap-2">
+                  {t("common.learnMore")}
+                  <ArrowRight className="h-4 w-4" />
+                </Button>
+              </Link>
+            </div>
+          </div>
         </div>
 
         {/* Separador B2B */}

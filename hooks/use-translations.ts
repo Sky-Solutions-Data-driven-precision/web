@@ -51,6 +51,11 @@ const translations = {
         title: "Seguridad y Monitoreo",
         description: "Vigilancia perimetral y monitoreo de instalaciones críticas",
       },
+      custom: {
+        badge: "Proyectos especiales · Empresas e instituciones",
+        title: "Soluciones aéreas a medida",
+        description: "¿Tenés un desafío donde un drone puede marcar la diferencia? Diseñamos e implementamos soluciones de infraestructura aérea adaptadas a tu organización: logística, operación y puesta en marcha, con nuestra flota o con tus propios equipos.",
+      },
       compliance: {
         badge: "Servicios B2B · Para operadores RPA",
         title: "Consultoría de compliance aeronáutico",
@@ -247,6 +252,7 @@ const translations = {
           topography: "Relevamientos Topográficos",
           security: "Seguridad y Monitoreo",
           science: "Aplicaciones Científicas",
+          custom: "Soluciones aéreas a medida",
           other: "Otro / Consulta General"
         },
         submit: {
@@ -343,6 +349,128 @@ const translations = {
           description: "Cumplimiento total de regulaciones argentinas y latinoamericanas para operaciones con drones."
         }
       }
+    },
+    custom: {
+      hero: {
+        badge: "Proyectos especiales · Empresas e instituciones",
+        title: "Soluciones aéreas a medida para tu organización",
+        description:
+          "Partimos de tu necesidad, no del drone. Analizamos el problema, diseñamos la solución y nos encargamos de la logística y la implementación, ya sea con nuestra flota o con los equipos de tu empresa o institución.",
+        cta: {
+          primary: "Contanos tu proyecto",
+          secondary: "Ver qué incluye",
+        },
+        imageAlt: "Drone operando en un proyecto de infraestructura aérea a medida",
+      },
+      positioning: {
+        headline: "Cada organización tiene un problema distinto. La solución también debería serlo.",
+        subheadline:
+          "Hay necesidades que no encajan en un servicio estándar. Ahí es donde diseñamos una operación aérea a la medida: qué volar, cómo, cuándo, con qué equipos y quién lo opera.",
+      },
+      services: {
+        title: "¿Qué incluye?",
+        description:
+          "Acompañamos el proyecto de punta a punta, o solo en las etapas que necesites.",
+        items: {
+          assessment: {
+            title: "Análisis de necesidades y factibilidad",
+            description:
+              "Relevamos el problema, el entorno operativo y las restricciones (técnicas, regulatorias y de espacio aéreo) para determinar si un drone es la herramienta adecuada y cómo aprovecharlo.",
+          },
+          design: {
+            title: "Diseño de la solución",
+            description:
+              "Definimos el tipo de aeronave, sensores, frecuencia de vuelo, perfiles de misión y entregables. Una arquitectura operativa pensada para tus objetivos reales.",
+          },
+          logistics: {
+            title: "Logística operativa",
+            description:
+              "Planificamos traslados, bases de operación, energía, ventanas meteorológicas, permisos y coordinación en sitio, para que la operación funcione sin fricciones.",
+          },
+          implementation: {
+            title: "Implementación y puesta en marcha",
+            description:
+              "Ejecutamos las primeras misiones, ajustamos procedimientos y dejamos la operación funcionando, con documentación y protocolos claros.",
+          },
+          training: {
+            title: "Capacitación de equipos",
+            description:
+              "Si la solución se opera con personal propio, entrenamos a tu equipo en procedimientos, seguridad operacional y uso de los datos obtenidos.",
+          },
+          data: {
+            title: "Integración de datos",
+            description:
+              "Procesamos la información capturada y la integramos a tus sistemas y flujos de trabajo, para que los datos se conviertan en decisiones.",
+          },
+        },
+      },
+      models: {
+        title: "Dos formas de trabajar",
+        description: "Nos adaptamos a los recursos que ya tenés.",
+        own: {
+          title: "Con nuestra flota",
+          description:
+            "Aportamos aeronaves, sensores, pilotos certificados y la estructura operativa. Vos te enfocás en el resultado.",
+          points: [
+            "Equipos y sensores según el proyecto",
+            "Pilotos certificados ANAC",
+            "Operación encuadrada en la normativa vigente",
+            "Sin inversión inicial en equipamiento",
+          ],
+        },
+        client: {
+          title: "Con tus drones",
+          description:
+            "Tu empresa o institución ya cuenta con equipos. Diseñamos e implementamos la operación sobre tu infraestructura existente.",
+          points: [
+            "Evaluación de tus equipos y su aptitud para la misión",
+            "Procedimientos y protocolos a medida",
+            "Capacitación de tu personal",
+            "Acompañamiento hasta que la operación sea autónoma",
+          ],
+        },
+      },
+      useCases: {
+        title: "¿Dónde puede aplicarse?",
+        description:
+          "Algunos ejemplos de necesidades en las que un drone puede formar parte de la solución.",
+        items: [
+          "Monitoreo periódico de obras, predios o infraestructura dispersa",
+          "Programas de inspección para organismos públicos y municipios",
+          "Apoyo aéreo a proyectos de investigación y extensión",
+          "Relevamiento y control en emergencias o eventos climáticos",
+          "Transporte o asistencia en zonas de difícil acceso",
+          "Pruebas piloto antes de incorporar drones a tu organización",
+        ],
+      },
+      process: {
+        title: "Cómo trabajamos",
+        description: "Un proceso iterativo, con foco en que la solución funcione en el terreno.",
+        steps: {
+          discovery: {
+            title: "Entendemos la necesidad",
+            description: "Conversamos con tu equipo para entender el problema, el contexto y qué resultado esperás.",
+          },
+          design: {
+            title: "Diseñamos la propuesta",
+            description: "Definimos la solución técnica, la logística, los recursos necesarios y los tiempos.",
+          },
+          pilot: {
+            title: "Implementamos",
+            description: "Ponemos en marcha la operación, ya sea con nuestra flota o con tus equipos, y ajustamos sobre la marcha.",
+          },
+          scale: {
+            title: "Acompañamos y escalamos",
+            description: "Evaluamos resultados, optimizamos y te acompañamos a sostener o ampliar la operación.",
+          },
+        },
+      },
+      cta: {
+        title: "¿Tenés un desafío en mente?",
+        description:
+          "Contanos qué necesitás resolver y evaluamos juntos cómo un drone puede ser parte de la solución.",
+        primary: "Contanos tu proyecto",
+      },
     },
     compliance: {
       hero: {
@@ -537,6 +665,11 @@ const translations = {
       security: {
         title: "Security & Monitoring",
         description: "Perimeter surveillance and critical facility monitoring",
+      },
+      custom: {
+        badge: "Special projects · Companies & institutions",
+        title: "Custom Aerial Solutions",
+        description: "Facing a challenge where a drone could make the difference? We design and implement aerial infrastructure solutions tailored to your organization: logistics, operations and deployment, with our fleet or with your own equipment.",
       },
       compliance: {
         badge: "B2B Services · For RPA Operators",
@@ -734,6 +867,7 @@ const translations = {
           topography: "Topographic Surveys",
           security: "Security & Monitoring",
           science: "Scientific Applications",
+          custom: "Custom Aerial Solutions",
           other: "Other / General Inquiry"
         },
         submit: {
@@ -830,6 +964,126 @@ const translations = {
           description: "Full compliance with Argentine and Latin American regulations for drone operations."
         }
       }
+    },
+    custom: {
+      hero: {
+        badge: "Special projects · Companies & institutions",
+        title: "Custom aerial solutions for your organization",
+        description:
+          "We start from your need, not the drone. We analyze the problem, design the solution and handle logistics and implementation, whether with our fleet or with your company's or institution's own equipment.",
+        cta: {
+          primary: "Tell us about your project",
+          secondary: "See what's included",
+        },
+        imageAlt: "Drone operating in a custom aerial infrastructure project",
+      },
+      positioning: {
+        headline: "Every organization has a different problem. The solution should be different too.",
+        subheadline:
+          "Some needs don't fit a standard service. That's where we design a tailored aerial operation: what to fly, how, when, with which equipment and who operates it.",
+      },
+      services: {
+        title: "What's included?",
+        description: "We support the project end to end, or only in the stages you need.",
+        items: {
+          assessment: {
+            title: "Needs and feasibility analysis",
+            description:
+              "We assess the problem, the operating environment and the constraints (technical, regulatory and airspace) to determine whether a drone is the right tool and how to make the most of it.",
+          },
+          design: {
+            title: "Solution design",
+            description:
+              "We define the aircraft type, sensors, flight frequency, mission profiles and deliverables. An operational architecture built around your real goals.",
+          },
+          logistics: {
+            title: "Operational logistics",
+            description:
+              "We plan transport, operating bases, power, weather windows, permits and on-site coordination so the operation runs smoothly.",
+          },
+          implementation: {
+            title: "Implementation and deployment",
+            description:
+              "We run the first missions, fine-tune procedures and leave the operation up and running, with clear documentation and protocols.",
+          },
+          training: {
+            title: "Team training",
+            description:
+              "If the solution is run by your own staff, we train your team in procedures, operational safety and use of the collected data.",
+          },
+          data: {
+            title: "Data integration",
+            description:
+              "We process the captured information and integrate it into your systems and workflows, turning data into decisions.",
+          },
+        },
+      },
+      models: {
+        title: "Two ways to work together",
+        description: "We adapt to the resources you already have.",
+        own: {
+          title: "With our fleet",
+          description:
+            "We provide aircraft, sensors, certified pilots and the operational structure. You focus on the outcome.",
+          points: [
+            "Equipment and sensors suited to the project",
+            "ANAC-certified pilots",
+            "Operations within current regulations",
+            "No upfront equipment investment",
+          ],
+        },
+        client: {
+          title: "With your drones",
+          description:
+            "Your company or institution already has equipment. We design and implement the operation on top of your existing infrastructure.",
+          points: [
+            "Assessment of your equipment and its fitness for the mission",
+            "Tailored procedures and protocols",
+            "Training for your staff",
+            "Support until the operation runs on its own",
+          ],
+        },
+      },
+      useCases: {
+        title: "Where can it be applied?",
+        description: "Some examples of needs where a drone can be part of the solution.",
+        items: [
+          "Periodic monitoring of construction sites, properties or dispersed infrastructure",
+          "Inspection programs for public agencies and municipalities",
+          "Aerial support for research and outreach projects",
+          "Surveying and control during emergencies or weather events",
+          "Transport or assistance in hard-to-reach areas",
+          "Pilot tests before bringing drones into your organization",
+        ],
+      },
+      process: {
+        title: "How we work",
+        description: "An iterative process focused on making the solution work in the field.",
+        steps: {
+          discovery: {
+            title: "We understand the need",
+            description: "We talk with your team to understand the problem, the context and the expected outcome.",
+          },
+          design: {
+            title: "We design the proposal",
+            description: "We define the technical solution, logistics, required resources and timelines.",
+          },
+          pilot: {
+            title: "We implement",
+            description: "We launch the operation, with our fleet or your equipment, and adjust along the way.",
+          },
+          scale: {
+            title: "We support and scale",
+            description: "We evaluate results, optimize and help you sustain or expand the operation.",
+          },
+        },
+      },
+      cta: {
+        title: "Have a challenge in mind?",
+        description:
+          "Tell us what you need to solve and we'll assess together how a drone can be part of the solution.",
+        primary: "Tell us about your project",
+      },
     },
     compliance: {
       hero: {
