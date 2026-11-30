@@ -13,6 +13,41 @@ import { useTranslations } from "@/hooks/use-translations"
 const BREVO_FORM_URL =
   "https://cce6c657.sibforms.com/serve/MUIFALjHorL1b_29UkhoJL2zQLtLie1YuD2bzXQqYdNh8iMlFtRAbEnyqXG1mrUQB8Y_-2ug1pruKxDHZ8oHchdqg7waiuqspN6x3E6kAOeUglu0z0eutxnzUzn8q2gblqtG7m8UFscmP5HxT5iyy4mesx_nrjovyjol2T4GL_O3nF7oih6O8E4lNgemty30rcO6PKTbimFKumkL3A=="
 
+// reCAPTCHA v3 del formulario de Brevo (el formulario lo exige)
+const RECAPTCHA_SITE_KEY = "6Lc-QzkuAAAAANjQGIj0zhKU56-7M6eEeEevyv0R"
+
+declare global {
+  interface Window {
+    grecaptcha?: {
+      ready: (cb: () => void) => void
+      execute: (siteKey: string, options: { action: string }) => Promise<string>
+    }
+  }
+}
+
+let recaptchaPromise: Promise<void> | null = null
+
+function loadRecaptcha(): Promise<void> {
+  if (recaptchaPromise) return recaptchaPromise
+  recaptchaPromise = new Promise((resolve, reject) => {
+    const script = document.createElement("script")
+    script.src = `https://www.google.com/recaptcha/api.js?render=${RECAPTCHA_SITE_KEY}`
+    script.async = true
+    script.onload = () => window.grecaptcha!.ready(() => resolve())
+    script.onerror = () => {
+      recaptchaPromise = null
+      reject(new Error("recaptcha"))
+    }
+    document.head.appendChild(script)
+  })
+  return recaptchaPromise
+}
+
+async function getRecaptchaToken(): Promise<string> {
+  await loadRecaptcha()
+  return window.grecaptcha!.execute(RECAPTCHA_SITE_KEY, { action: "submit" })
+}
+
 type Status = "idle" | "loading" | "success" | "error"
 
 interface NewsletterProps {
@@ -43,11 +78,21 @@ export function Newsletter({ variant = "card" }: NewsletterProps) {
     }
 
     setStatus("loading")
+    let token = ""
+    try {
+      token = await getRecaptchaToken()
+    } catch {
+      setStatus("error")
+      setError(t("newsletter.errors.generic"))
+      return
+    }
+
     const body = new FormData()
     body.append("EMAIL", email)
     body.append("OPT_IN", "1")
     body.append("email_address_check", honeypot)
     body.append("locale", language === "en" ? "en" : "es")
+    body.append("g-recaptcha-response", token)
 
     try {
       const res = await fetch(`${BREVO_FORM_URL}?isAjax=1`, { method: "POST", body })
@@ -63,11 +108,14 @@ export function Newsletter({ variant = "card" }: NewsletterProps) {
   }
 
   const isCard = variant === "card"
+  const wrapperClass = isCard
+    ? "mt-8 rounded-xl border border-primary/30 bg-primary/5 p-6"
+    : "mx-auto max-w-xl text-center"
 
   if (status === "success") {
     return (
-      <div className={isCard ? "mt-8 rounded-xl border border-primary/30 bg-primary/5 p-6" : ""}>
-        <div className="flex items-start gap-3">
+      <div className={wrapperClass}>
+        <div className={`flex items-start gap-3 ${isCard ? "" : "justify-center text-left"}`}>
           <CheckCircle2 className="h-5 w-5 text-primary shrink-0 mt-0.5" />
           <div>
             <p className="font-semibold">{t("newsletter.success.title")}</p>
@@ -79,15 +127,15 @@ export function Newsletter({ variant = "card" }: NewsletterProps) {
   }
 
   return (
-    <div className={isCard ? "mt-8 rounded-xl border border-primary/30 bg-primary/5 p-6" : ""}>
-      <div className="flex items-center gap-2 mb-2">
+    <div className={wrapperClass}>
+      <div className={`flex items-center gap-2 mb-2 ${isCard ? "" : "justify-center"}`}>
         <Mail className="h-5 w-5 text-primary" />
         <h3 className="font-semibold">{t("newsletter.title")}</h3>
       </div>
       <p className="text-sm text-muted-foreground mb-4">{t("newsletter.description")}</p>
 
-      <form onSubmit={handleSubmit} noValidate className="space-y-3">
-        <div className={isCard ? "flex flex-col sm:flex-row gap-2" : "flex flex-col gap-2"}>
+      <form onSubmit={handleSubmit} onFocus={() => loadRecaptcha().catch(() => {})} noValidate className="space-y-3">
+        <div className="flex flex-col sm:flex-row gap-2">
           <Label htmlFor={`${idPrefix}-email`} className="sr-only">
             {t("newsletter.placeholder")}
           </Label>
@@ -122,7 +170,7 @@ export function Newsletter({ variant = "card" }: NewsletterProps) {
           className="hidden"
         />
 
-        <div className="flex items-start gap-2">
+        <div className="flex items-start gap-2 text-left">
           <Checkbox
             id={`${idPrefix}-consent`}
             checked={consent}

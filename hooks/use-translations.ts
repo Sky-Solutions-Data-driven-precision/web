@@ -105,7 +105,7 @@ const translations = {
       description: "Recibí las novedades del blog: normativa ANAC, casos de uso y tecnología de drones. Sin spam, una vez por semana como máximo.",
       placeholder: "Tu email",
       button: "Suscribirme",
-      consent: "Acepto recibir emails de Sky Solutions y el tratamiento de mis datos según la Ley 25.326. Puedo darme de baja en cualquier momento desde el enlace de cada email.",
+      consent: "Acepto recibir emails de Sky Solutions y el tratamiento de mis datos según la Ley 25.326. Puedo darme de baja en cualquier momento desde el enlace de cada email. Este formulario está protegido por reCAPTCHA de Google.",
       success: {
         title: "¡Casi listo!",
         description: "Te enviamos un email para confirmar la suscripción. Revisá también la carpeta de spam.",
@@ -736,7 +736,7 @@ const translations = {
       description: "Get the latest from our blog: ANAC regulations, use cases and drone technology. No spam, at most once a week.",
       placeholder: "Your email",
       button: "Subscribe",
-      consent: "I agree to receive emails from Sky Solutions and to the processing of my data under Argentine Law 25,326. I can unsubscribe at any time using the link in each email.",
+      consent: "I agree to receive emails from Sky Solutions and to the processing of my data under Argentine Law 25,326. I can unsubscribe at any time using the link in each email. This form is protected by Google reCAPTCHA.",
       success: {
         title: "Almost done!",
         description: "We sent you an email to confirm your subscription. Please check your spam folder too.",

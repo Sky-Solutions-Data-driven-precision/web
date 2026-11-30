@@ -106,7 +106,7 @@ export function Footer() {
 
         </div>
 
-        <div className="border-t border-border mt-8 pt-8 max-w-xl">
+        <div className="border-t border-border mt-8 pt-8">
           <Newsletter variant="compact" />
         </div>
 
