@@ -4,6 +4,7 @@ import Link from "next/link"
 import Image from "next/image"
 import { useTheme } from "next-themes"
 import { useTranslations } from "@/hooks/use-translations"
+import { Newsletter } from "@/components/newsletter"
 import { Facebook, Twitter, Instagram, Linkedin, Mail, MapPin } from "lucide-react"
 
 export function Footer() {
@@ -103,6 +104,10 @@ export function Footer() {
             </div>
           </div>
 
+        </div>
+
+        <div className="border-t border-border mt-8 pt-8 max-w-xl">
+          <Newsletter variant="compact" />
         </div>
 
         <div className="border-t border-border mt-8 pt-8 text-center text-muted-foreground">

@@ -6,6 +6,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Badge } from "@/components/ui/badge"
 import { Calendar, User, Clock, ArrowLeft, Share2, BookOpen, Tag } from "lucide-react"
 import { useTranslations } from "@/hooks/use-translations"
+import { Newsletter } from "@/components/newsletter"
 
 interface BlogPost {
   slug: string
@@ -182,6 +183,9 @@ export default function BlogPostClient({ post, processedContent, headings, jsonL
                     </div>
                   </footer>
 
+                  {/* Newsletter */}
+                  <Newsletter />
+
                   {/* Author Bio */}
                   <Card className="mt-8" itemScope itemType="http://schema.org/Person">
                     <CardHeader>
@@ -237,7 +241,9 @@ export default function BlogPostClient({ post, processedContent, headings, jsonL
                         <p className="text-sm mb-4 opacity-90">
                           {t('blog.post.consultDescription')}
                         </p>
-                        <Button className="w-full glow-border text-white hover:text-white">{t('blog.post.freeConsult')}</Button>
+                        <Link href="/contacto">
+                          <Button className="w-full glow-border text-white hover:text-white">{t('blog.post.freeConsult')}</Button>
+                        </Link>
                       </CardContent>
                     </Card>
                   </div>

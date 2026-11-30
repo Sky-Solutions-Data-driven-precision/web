@@ -49,6 +49,17 @@ marked.setOptions({
   gfm: true,
 })
 
+// Los enlaces del contenido abren en una pestaña nueva (salvo anclas internas)
+marked.use({
+  renderer: {
+    link(href: string, title: string | null | undefined, text: string) {
+      const titleAttr = title ? ` title="${title}"` : ''
+      if (href.startsWith('#')) return `<a href="${href}"${titleAttr}>${text}</a>`
+      return `<a href="${href}"${titleAttr} target="_blank" rel="noopener noreferrer">${text}</a>`
+    },
+  },
+})
+
 export function getAllPosts(): BlogPost[] {
   if (!fs.existsSync(postsDirectory)) {
     return []

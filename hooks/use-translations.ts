@@ -100,6 +100,22 @@ const translations = {
       contact: "Contactar Ahora",
       quote: "Solicitar Cotización",
     },
+    newsletter: {
+      title: "Suscribite al newsletter",
+      description: "Recibí las novedades del blog: normativa ANAC, casos de uso y tecnología de drones. Sin spam, una vez por semana como máximo.",
+      placeholder: "Tu email",
+      button: "Suscribirme",
+      consent: "Acepto recibir emails de Sky Solutions y el tratamiento de mis datos según la Ley 25.326. Puedo darme de baja en cualquier momento desde el enlace de cada email.",
+      success: {
+        title: "¡Casi listo!",
+        description: "Te enviamos un email para confirmar la suscripción. Revisá también la carpeta de spam.",
+      },
+      errors: {
+        email: "Ingresá un email válido.",
+        consent: "Para suscribirte tenés que aceptar recibir emails.",
+        generic: "No pudimos registrar tu suscripción. Probá de nuevo en unos minutos.",
+      },
+    },
     footer: {
       description: "Soluciones profesionales con drones para empresas e instituciones en Argentina.",
       company: "Empresa",
@@ -714,6 +730,22 @@ const translations = {
       description: "Contact us today and discover how our drone solutions can optimize your operations.",
       contact: "Contact Now",
       quote: "Request Quote",
+    },
+    newsletter: {
+      title: "Subscribe to our newsletter",
+      description: "Get the latest from our blog: ANAC regulations, use cases and drone technology. No spam, at most once a week.",
+      placeholder: "Your email",
+      button: "Subscribe",
+      consent: "I agree to receive emails from Sky Solutions and to the processing of my data under Argentine Law 25,326. I can unsubscribe at any time using the link in each email.",
+      success: {
+        title: "Almost done!",
+        description: "We sent you an email to confirm your subscription. Please check your spam folder too.",
+      },
+      errors: {
+        email: "Please enter a valid email.",
+        consent: "You need to agree to receive emails to subscribe.",
+        generic: "We couldn't register your subscription. Please try again in a few minutes.",
+      },
     },
     footer: {
       description: "Professional drone solutions for companies and institutions in Argentina.",
