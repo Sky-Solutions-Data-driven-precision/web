@@ -214,11 +214,21 @@ export default function SeguridadPage() {
             </div>
 
             <div className="space-y-6">
-              <div className="aspect-video bg-muted rounded-lg flex items-center justify-center">
-                <span className="text-muted-foreground">Imagen: Centro de control de seguridad</span>
+              <div className="aspect-video bg-muted rounded-lg overflow-hidden">
+                <img
+                  src="/images/blog/licencia-piloto-drones-argentina.jpg"
+                  alt="Piloto operando un drone con control remoto y tablet"
+                  loading="lazy"
+                  className="w-full h-full object-cover"
+                />
               </div>
-              <div className="aspect-video bg-muted rounded-lg flex items-center justify-center">
-                <span className="text-muted-foreground">Imagen: Vista térmica nocturna</span>
+              <div className="aspect-video bg-muted rounded-lg overflow-hidden">
+                <img
+                  src="/images/blog/donde-se-puede-volar-drone-argentina.jpg"
+                  alt="Drone volando al atardecer sobre la ciudad"
+                  loading="lazy"
+                  className="w-full h-full object-cover"
+                />
               </div>
             </div>
           </div>
@@ -230,8 +240,13 @@ export default function SeguridadPage() {
         <div className="container mx-auto px-4">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div className="space-y-6">
-              <div className="aspect-video bg-muted rounded-lg flex items-center justify-center">
-                <span className="text-muted-foreground">Imagen: Instalaciones industriales protegidas</span>
+              <div className="aspect-video bg-muted rounded-lg overflow-hidden">
+                <img
+                  src="/images/blog/inspeccion-lineas-electricas-con-drones.jpg"
+                  alt="Torres de alta tensión al atardecer"
+                  loading="lazy"
+                  className="w-full h-full object-cover"
+                />
               </div>
             </div>
 

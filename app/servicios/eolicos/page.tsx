@@ -197,8 +197,13 @@ export default function EolicosPage() {
             </div>
 
             <div className="space-y-6">
-              <div className="aspect-video bg-muted rounded-lg flex items-center justify-center">
-                <span className="text-muted-foreground">Imagen: Proceso de inspección paso a paso</span>
+              <div className="aspect-video bg-muted rounded-lg overflow-hidden">
+                <img
+                  src="/images/blog/inspeccion-parques-eolicos-con-drones.jpg"
+                  alt="Aerogeneradores en un parque eólico"
+                  loading="lazy"
+                  className="w-full h-full object-cover"
+                />
               </div>
             </div>
           </div>

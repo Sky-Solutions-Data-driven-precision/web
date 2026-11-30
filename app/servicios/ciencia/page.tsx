@@ -199,11 +199,21 @@ export default function CienciaPage() {
             </div>
 
             <div className="space-y-6">
-              <div className="aspect-video bg-muted rounded-lg flex items-center justify-center">
-                <span className="text-muted-foreground">Imagen: Equipo científico con drones</span>
+              <div className="aspect-video bg-muted rounded-lg overflow-hidden">
+                <img
+                  src="/images/blog/drones-investigacion-cientifica.jpg"
+                  alt="Vista aérea de una colonia de flamencos en un humedal"
+                  loading="lazy"
+                  className="w-full h-full object-cover"
+                />
               </div>
-              <div className="aspect-video bg-muted rounded-lg flex items-center justify-center">
-                <span className="text-muted-foreground">Imagen: Datos científicos recolectados</span>
+              <div className="aspect-video bg-muted rounded-lg overflow-hidden">
+                <img
+                  src="/images/blog/lidar-vs-fotogrametria-drones.jpg"
+                  alt="Vista cenital de un bosque tomada con drone"
+                  loading="lazy"
+                  className="w-full h-full object-cover"
+                />
               </div>
             </div>
           </div>

@@ -236,8 +236,13 @@ export default function TopografiaPage() {
             </div>
 
             <div className="space-y-6">
-              <div className="aspect-video bg-muted rounded-lg flex items-center justify-center">
-                <span className="text-muted-foreground">Imagen: Proceso de relevamiento topográfico</span>
+              <div className="aspect-video bg-muted rounded-lg overflow-hidden">
+                <img
+                  src="/images/blog/relevamiento-topografico-con-drones-rtk-ppk.jpg"
+                  alt="Drone en vuelo para relevamiento topográfico"
+                  loading="lazy"
+                  className="w-full h-full object-cover"
+                />
               </div>
             </div>
           </div>
@@ -249,8 +254,13 @@ export default function TopografiaPage() {
         <div className="container mx-auto px-4">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div className="space-y-6">
-              <div className="aspect-video bg-muted rounded-lg flex items-center justify-center">
-                <span className="text-muted-foreground">Imagen: Aplicaciones topográficas</span>
+              <div className="aspect-video bg-muted rounded-lg overflow-hidden">
+                <img
+                  src="/images/blog/calculo-volumenes-acopios-con-drones.jpg"
+                  alt="Vista aérea de una explotación a cielo abierto con acopios"
+                  loading="lazy"
+                  className="w-full h-full object-cover"
+                />
               </div>
             </div>
 

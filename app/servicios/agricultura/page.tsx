@@ -125,11 +125,21 @@ export default function AgriculturaPage() {
             </div>
 
             <div className="space-y-6">
-              <div className="aspect-video bg-muted rounded-lg flex items-center justify-center">
-                <span className="text-muted-foreground">Imagen: Drone sobrevolando cultivo</span>
+              <div className="aspect-video bg-muted rounded-lg overflow-hidden">
+                <img
+                  src="/images/blog/pulverizacion-con-drones-costos-por-hectarea.jpg"
+                  alt="Drone pulverizador sobrevolando un cultivo"
+                  loading="lazy"
+                  className="w-full h-full object-cover"
+                />
               </div>
-              <div className="aspect-video bg-muted rounded-lg flex items-center justify-center">
-                <span className="text-muted-foreground">Imagen: Mapa de índices NDVI</span>
+              <div className="aspect-video bg-muted rounded-lg overflow-hidden">
+                <img
+                  src="/images/blog/mapas-ndvi-con-drones.jpg"
+                  alt="Vista aérea de lotes agrícolas con distinto vigor"
+                  loading="lazy"
+                  className="w-full h-full object-cover"
+                />
               </div>
             </div>
           </div>
