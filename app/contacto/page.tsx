@@ -466,12 +466,6 @@ export default function ContactoPage() {
                 </p>
                 <div className="flex flex-col sm:flex-row gap-4 justify-center">
                   <Button size="lg" variant="outline" asChild>
-                    <a href="tel:+5493517660102">
-                      <Phone className="mr-2 h-4 w-4" />
-                      {t('contact.form.cta.callNow')}
-                    </a>
-                  </Button>
-                  <Button size="lg" variant="outline" asChild>
                     <a href="https://wa.me/5493517660102" target="_blank" rel="noopener noreferrer">
                       <Phone className="mr-2 h-4 w-4" />
                       {t('contact.form.cta.whatsapp')}

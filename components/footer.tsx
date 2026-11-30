@@ -5,7 +5,7 @@ import Image from "next/image"
 import { useTheme } from "next-themes"
 import { useTranslations } from "@/hooks/use-translations"
 import { Newsletter } from "@/components/newsletter"
-import { Facebook, Twitter, Instagram, Linkedin, Mail, MapPin } from "lucide-react"
+import { Facebook, Twitter, Instagram, Linkedin, Mail, MapPin, MessageCircle } from "lucide-react"
 
 export function Footer() {
   const { resolvedTheme } = useTheme()
@@ -97,6 +97,15 @@ export function Footer() {
                 <Mail className="h-4 w-4" />
                 <span>{t("contact.info.email.value")}</span>
               </div>
+              <a
+                href="https://wa.me/5493517660102"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center space-x-2 text-muted-foreground hover:text-primary"
+              >
+                <MessageCircle className="h-4 w-4" />
+                <span>WhatsApp {t("contact.info.phone.value")}</span>
+              </a>
               <div className="flex items-center space-x-2 text-muted-foreground">
                 <MapPin className="h-4 w-4" />
                 <span>{t("contact.info.location.value")}</span>
