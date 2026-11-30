@@ -308,8 +308,11 @@ export default function CompliancePage() {
               size="lg"
               variant="outline"
               className="border-white text-white hover:bg-white hover:text-primary bg-transparent"
+              asChild
             >
-              {t("compliance.cta.secondary")}
+              <a href="https://wa.me/5493517660102" target="_blank" rel="noopener noreferrer">
+                {t("compliance.cta.secondary")}
+              </a>
             </Button>
           </div>
         </div>
