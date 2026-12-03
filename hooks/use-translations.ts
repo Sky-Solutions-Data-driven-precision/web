@@ -123,6 +123,10 @@ const translations = {
       privacy: "Política de Privacidad",
       rights: "Todos los derechos reservados.",
     },
+    whatsapp: {
+      label: "Enviar mensaje",
+      ariaLabel: "Escribinos por WhatsApp a atención al cliente",
+    },
     common: {
       learnMore: "Conocer Más",
     },
@@ -753,6 +757,10 @@ const translations = {
       contact: "Contact",
       privacy: "Privacy Policy",
       rights: "All rights reserved.",
+    },
+    whatsapp: {
+      label: "Send a message",
+      ariaLabel: "Message our customer service on WhatsApp",
     },
     common: {
       learnMore: "Learn More",
