@@ -1,6 +1,8 @@
 "use client"
 
 import Image from "next/image"
+import Link from "next/link"
+import { ArrowRight, BadgeCheck } from "lucide-react"
 import { useTranslations } from "@/hooks/use-translations"
 
 export default function NosotrosPage() {
@@ -34,6 +36,28 @@ export default function NosotrosPage() {
             <p className="text-lg text-muted-foreground leading-relaxed">
               {t("aboutPage.whoWeAre.content")}
             </p>
+          </section>
+
+          {/* Liderazgo */}
+          <section className="border rounded-lg p-8 flex flex-col md:flex-row gap-6 md:items-center">
+            <div className="w-20 h-20 rounded-full bg-primary/10 border-2 border-primary/20 flex items-center justify-center flex-shrink-0 mx-auto md:mx-0">
+              <BadgeCheck className="h-9 w-9 text-primary" />
+            </div>
+            <div className="flex-1">
+              <h2 className="text-3xl font-bold mb-2">{t("aboutPage.leadership.title")}</h2>
+              <p className="text-xl font-semibold">Patricio Pantaleo</p>
+              <p className="text-sm text-muted-foreground mb-4">{t("aboutPage.leadership.role")}</p>
+              <p className="text-lg text-muted-foreground leading-relaxed mb-4">
+                {t("aboutPage.leadership.content")}
+              </p>
+              <Link
+                href="/servicios/compliance"
+                className="inline-flex items-center gap-1.5 text-primary font-medium hover:underline"
+              >
+                {t("aboutPage.leadership.cta")}
+                <ArrowRight className="h-4 w-4" />
+              </Link>
+            </div>
           </section>
 
           {/* Nuestra Especialización */}

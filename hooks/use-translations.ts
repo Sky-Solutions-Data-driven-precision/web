@@ -353,6 +353,12 @@ const translations = {
         title: "Quiénes Somos",
         content: "Somos una empresa joven radicada en el sur de Córdoba, Argentina, con el objetivo de ofrecer servicios profesionales y de calidad en el sector de tecnología de drones. Nos certificamos ante ANAC y cumplimos con todas las normativas necesarias para operar con drones en República Argentina y Latinoamérica, siguiendo las regulaciones vigentes."
       },
+      leadership: {
+        title: "Quién lidera el equipo",
+        role: "Fundador · Piloto RPA certificado ANAC · Responsable operacional",
+        content: "Sky Solutions es un equipo liderado por Patricio Pantaleo, piloto de RPA certificado por ANAC y responsable operacional de la empresa. Cada proyecto cuenta con su supervisión directa, desde la planificación hasta la entrega de los datos.",
+        cta: "Ver habilitación y servicios de compliance"
+      },
       specialization: {
         title: "Nuestra Especialización",
         paragraph1: "Nos especializamos en el manejo de datos relevados por drones, ofreciendo business intelligence e interpretación de datos para optimizar recursos y ampliar márgenes de utilidad. Transformamos información aérea en decisiones estratégicas para tu proyecto.",
@@ -987,6 +993,12 @@ const translations = {
       whoWeAre: {
         title: "Who We Are",
         content: "We are a young company based in southern Córdoba, Argentina, with the goal of offering professional and quality services in the drone technology sector. We are certified by ANAC and comply with all necessary regulations to operate drones in the Argentine Republic and Latin America, following current regulations."
+      },
+      leadership: {
+        title: "Who leads the team",
+        role: "Founder · ANAC-certified RPA pilot · Head of operations",
+        content: "Sky Solutions is a team led by Patricio Pantaleo, an ANAC-certified RPA pilot and the company's head of operations. Patricio directly supervises every project, from planning to data delivery.",
+        cta: "See certification and compliance services"
       },
       specialization: {
         title: "Our Specialization",
