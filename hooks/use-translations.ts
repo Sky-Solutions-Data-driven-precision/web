@@ -61,7 +61,7 @@ const translations = {
       compliance: {
         badge: "Servicios B2B · Para operadores RPA",
         title: "Consultoría de compliance aeronáutico",
-        description: "¿Operás drones pero no tenés el circuito regulatorio completo? MOE, CETA-RPA/RPAS, registros provinciales y piloto certificado disponible. Tu operación, con respaldo normativo real.",
+        description: "¿Operás drones pero no tenés el circuito regulatorio completo? MOE, CERPA/RPAS, registros provinciales y piloto certificado disponible. Tu operación, con respaldo normativo real.",
       },
     },
     stats: {
@@ -74,7 +74,7 @@ const translations = {
       title: "Por qué elegir Sky Solutions",
       description:
         "Somos líderes en servicios profesionales con drones en Argentina. Nuestro equipo combina experiencia técnica con tecnología de vanguardia para entregar resultados precisos y confiables.",
-      experience: "Años de Experiencia",
+      ai: "Procesamiento con IA",
       certification: "Certificación ANAC",
       support: "Soporte Técnico",
       imageAlt: "Drone de Sky Solutions volando sobre un campo en el sur de Córdoba",
@@ -507,7 +507,7 @@ const translations = {
         badge: "Servicios B2B · Para operadores RPA",
         title: "Profesionalización operacional para tu empresa de drones",
         description:
-          "Acompañamos a operadores y empresas que ya trabajan con drones en el camino hacia la certificación completa: MOE, CETA-RPA/RPAS, registros provinciales y piloto certificado disponible. Tu negocio, con respaldo normativo real.",
+          "Acompañamos a operadores y empresas que ya trabajan con drones en el camino hacia la certificación completa: MOE, CERPA/RPAS, registros provinciales y piloto certificado disponible. Tu negocio, con respaldo normativo real.",
         cta: {
           primary: "Consulta sin cargo",
           secondary: "Ver servicios",
@@ -528,17 +528,17 @@ const translations = {
           audit: {
             title: "Diagnóstico de compliance",
             description:
-              "Analizamos el estado regulatorio actual de tu operación: habilitaciones ANAC vigentes, registros faltantes, brechas respecto a la Resolución 550/2025 y normativas provinciales. Resultado: un informe claro con el camino a seguir.",
+              "Analizamos el estado regulatorio actual de tu operación: habilitaciones ANAC vigentes, registros faltantes, brechas respecto a las RAAC 100, 101 y 102 (Resoluciones 550/2025 y 904/2026) y normativas provinciales. Resultado: un informe claro con el camino a seguir.",
           },
           moe: {
             title: "Redacción de MOE y SGR",
             description:
-              "Elaboramos el Manual de Operaciones del Explotador (MOE) y el Sistema de Gestión de Riesgo (SGR) requeridos por ANAC para la categoría específica y el CETA-RPA/RPAS. Documentación técnica completa, adaptada a tus operaciones reales.",
+              "Elaboramos el Manual de Operaciones del Explotador (MOE) y el Sistema de Gestión de Riesgo (SGR) requeridos por ANAC para la categoría específica y el CERPA/RPAS. Documentación técnica completa, adaptada a tus operaciones reales.",
           },
           ceta: {
-            title: "Gestión del CETA-RPA/RPAS",
+            title: "Gestión del CERPA/RPAS",
             description:
-              "Gestionamos el Certificado de Explotador de RPA/RPAS (CETA-RPA/RPAS) ante ANAC bajo el nuevo marco de la Resolución 550/2025. Nos encargamos de la tramitación completa: documentación, presentación y seguimiento hasta la aprobación.",
+              "Gestionamos el Certificado de Explotador de RPA/RPAS (CERPA/RPAS, tramitado como CE-RPA) ante ANAC bajo el marco vigente de la Resolución 904/2026. Nos encargamos de la tramitación completa: documentación, presentación y seguimiento hasta la aprobación.",
           },
           pilot: {
             title: "Piloto certificado disponible",
@@ -567,7 +567,7 @@ const translations = {
             description:
               "Contratistas o productores que incorporaron drones a su operación pero no completaron el circuito regulatorio.",
             needs: [
-              "Operan sin CETA-RPA/RPAS vigente",
+              "Operan sin CERPA/RPAS vigente",
               "Necesitan inscripción provincial para aplicaciones",
               "Quieren facturar servicios a terceros legalmente",
               "Requieren Operario de Fitosanitarios acreditado",
@@ -706,7 +706,7 @@ const translations = {
       compliance: {
         badge: "B2B Services · For RPA Operators",
         title: "UAS Compliance Services",
-        description: "Do you operate drones but lack full regulatory compliance? MOE, CETA-RPA/RPAS, provincial registries and a certified pilot available. Your operation, with real regulatory backing.",
+        description: "Do you operate drones but lack full regulatory compliance? MOE, CERPA/RPAS, provincial registries and a certified pilot available. Your operation, with real regulatory backing.",
       },
     },
     stats: {
@@ -719,7 +719,7 @@ const translations = {
       title: "Why choose Sky Solutions",
       description:
         "We are leaders in professional drone services in Argentina. Our team combines technical expertise with cutting-edge technology to deliver precise and reliable results.",
-      experience: "Years of Experience",
+      ai: "AI-Powered Processing",
       certification: "ANAC Certification",
       support: "Technical Support",
       imageAlt: "Sky Solutions drone flying over a field in southern Córdoba",
@@ -1150,7 +1150,7 @@ const translations = {
         badge: "B2B Services · For RPA Operators",
         title: "Operational professionalization for your drone company",
         description:
-          "We support operators and companies that already work with drones on the path to full certification: MOE, CETA-RPA/RPAS, provincial registries and a certified pilot available. Your business, with real regulatory backing.",
+          "We support operators and companies that already work with drones on the path to full certification: MOE, CERPA/RPAS, provincial registries and a certified pilot available. Your business, with real regulatory backing.",
         cta: {
           primary: "Free consultation",
           secondary: "View services",
@@ -1170,17 +1170,17 @@ const translations = {
           audit: {
             title: "Compliance diagnosis",
             description:
-              "We analyze the current regulatory status of your operation: active ANAC authorizations, missing registrations, gaps with Resolution 550/2025 and provincial regulations. Result: a clear report with the path forward.",
+              "We analyze the current regulatory status of your operation: active ANAC authorizations, missing registrations, gaps with RAAC Parts 100, 101 and 102 (Resolutions 550/2025 and 904/2026) and provincial regulations. Result: a clear report with the path forward.",
           },
           moe: {
             title: "MOE and SGR drafting",
             description:
-              "We prepare the Operator's Operations Manual (MOE) and the Risk Management System (SGR) required by ANAC for the specific category and the CETA-RPA/RPAS. Complete technical documentation, tailored to your actual operations.",
+              "We prepare the Operator's Operations Manual (MOE) and the Risk Management System (SGR) required by ANAC for the specific category and the CERPA/RPAS. Complete technical documentation, tailored to your actual operations.",
           },
           ceta: {
-            title: "CETA-RPA/RPAS management",
+            title: "CERPA/RPAS management",
             description:
-              "We manage the RPA/RPAS Operator Certificate (CETA-RPA/RPAS) with ANAC under the new framework of Resolution 550/2025. We handle the full process: documentation, submission and follow-up through to approval.",
+              "We manage the RPA/RPAS Operator Certificate (CERPA/RPAS, filed as CE-RPA) with ANAC under the current framework of Resolution 904/2026. We handle the full process: documentation, submission and follow-up through to approval.",
           },
           pilot: {
             title: "Certified pilot available",
@@ -1209,7 +1209,7 @@ const translations = {
             description:
               "Contractors or producers who incorporated drones into their operation but have not completed the regulatory process.",
             needs: [
-              "Operating without a valid CETA-RPA/RPAS",
+              "Operating without a valid CERPA/RPAS",
               "Need provincial registration for applications",
               "Want to legally invoice services to third parties",
               "Require an accredited Phytosanitary Operator",

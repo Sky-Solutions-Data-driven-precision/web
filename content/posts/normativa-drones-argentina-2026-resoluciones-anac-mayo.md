@@ -14,6 +14,8 @@ imageAlt: "Operador profesional revisando el marco normativo de drones vigente e
 
 # Normativa de drones Argentina 2026: qué cambia con las resoluciones ANAC de mayo
 
+> **Actualización (diciembre de 2026):** la [Resolución ANAC 904/2026](/blog/resolucion-anac-904-2026-drones/) volvió a modificar las RAAC 100, 101 y 102. En la Parte 102, el CETA pasó a ser el Certificado de Explotador de RPA/RPAS (CE-RPA o CERPA/RPAS), y las dispensas ahora se llaman autorizaciones operacionales. Los CETA ya emitidos siguen siendo válidos.
+
 El 22 de mayo de 2026 la ANAC publicó tres resoluciones de manera simultánea —la **311, la 312 y la 313**— que actualizan de forma coordinada el marco normativo aeronáutico. No son retoques aislados: forman un paquete que toca la aviación general, la operación de drones y el trabajo aéreo agrícola en el mismo acto administrativo. Para quienes operamos RPA/RPAS de manera profesional, la pieza central es la **resolución ANAC 312/2026**, que enmienda la RAAC Parte 100.
 
 Se trata de la primera actualización significativa desde la **Resolución 550/2025**, la norma que reescribió el sistema y creó las RAAC 100, 101 y 102. La 550 armó el nuevo esqueleto y ahora, un año después, llega la primera gran enmienda que lo ajusta con la operación real. En esta nota repasamos qué cambia, qué sigue igual y qué implica en la práctica para operadores, empresas y organismos.

@@ -54,8 +54,8 @@ export function About() {
             <Card className="relative -mt-16 mx-4 sm:mx-auto sm:max-w-sm lg:absolute lg:-bottom-8 lg:-left-4 lg:mt-0 lg:mx-0 shadow-lg">
               <CardContent className="grid grid-cols-3 gap-4 p-6">
                 <div className="text-center">
-                  <div className="text-2xl font-bold text-primary mb-1">8+</div>
-                  <div className="text-xs text-muted-foreground">{t("about.experience")}</div>
+                  <div className="text-2xl font-bold text-primary mb-1">IA</div>
+                  <div className="text-xs text-muted-foreground">{t("about.ai")}</div>
                 </div>
                 <div className="text-center">
                   <div className="text-2xl font-bold text-primary mb-1">ANAC</div>
