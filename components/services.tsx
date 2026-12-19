@@ -127,11 +127,11 @@ export function Services() {
         {/* Imagen aérea propia */}
         <div className="relative w-full h-56 md:h-72 lg:h-80 rounded-2xl overflow-hidden mb-12 shadow-xl">
           <Image
-            src="/images/propias/aerea-pueblo-campo-3.jpg"
+            src="/images/propias/aerea-pueblo-campo-1.jpg"
             alt={t("services.imageAlt")}
             fill
             sizes="(min-width: 1400px) 1400px, 100vw"
-            className="object-cover object-[50%_32%]"
+            className="object-cover object-[50%_72%]"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent" />
           <p className="absolute bottom-4 left-5 text-sm text-white/90 font-medium drop-shadow">
