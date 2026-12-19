@@ -3,7 +3,7 @@ title: "El uso de drones en arqueología: revolucionando la documentación del P
 excerpt: "Los drones han transformado la arqueología moderna, ofreciendo resoluciones submilimétricas y capacidades de análisis sin precedentes para la documentación y conservación del patrimonio cultural."
 category: "Patrimonio Cultural"
 author: "Equipo Sky Solutions"
-authorBio: "Geoarqueóloga especializada en teledetección aplicada al patrimonio cultural. Investigadora CONICET con más de 20 años de experiencia en aplicaciones de sensores remotos en arqueología."
+authorBio: "Especialistas en operaciones de drones con certificación ANAC. Más de 5 años de experiencia en relevamientos fotogramétricos, teledetección aplicada al patrimonio y consultoría normativa para operadores de RPAs en Argentina."
 date: "2025-01-29"
 readTime: "12 min"
 tags: ["Arqueología", "Drones", "Patrimonio Cultural", "Fotogrametría", "Geoarqueología"]
