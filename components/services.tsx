@@ -5,6 +5,7 @@ import { Button } from "@/components/ui/button"
 import { Wheat, Leaf, Wind, Microscope, Map, Shield, BadgeCheck, ArrowRight, FileText, Award, Users, Puzzle, Plane, Building2, Truck } from "lucide-react"
 import { useTranslations } from "@/hooks/use-translations"
 import Link from "next/link"
+import Image from "next/image"
 
 export function Services() {
   const { t } = useTranslations()
@@ -121,6 +122,21 @@ export function Services() {
             {t("services.title")}
           </h2>
           <p className="text-xl text-muted-foreground max-w-2xl mx-auto">{t("services.description")}</p>
+        </div>
+
+        {/* Imagen aérea propia */}
+        <div className="relative w-full h-56 md:h-72 lg:h-80 rounded-2xl overflow-hidden mb-12 shadow-xl">
+          <Image
+            src="/images/propias/aerea-pueblo-campo-3.jpg"
+            alt={t("services.imageAlt")}
+            fill
+            sizes="(min-width: 1400px) 1400px, 100vw"
+            className="object-cover object-[50%_32%]"
+          />
+          <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent" />
+          <p className="absolute bottom-4 left-5 text-sm text-white/90 font-medium drop-shadow">
+            {t("services.imageCaption")}
+          </p>
         </div>
 
         {/* Servicios prioritarios */}

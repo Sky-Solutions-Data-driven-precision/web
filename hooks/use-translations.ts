@@ -27,6 +27,8 @@ const translations = {
     services: {
       title: "Nuestros Servicios",
       description: "Ofrecemos soluciones especializadas con drones para diferentes sectores industriales",
+      imageAlt: "Vista aérea con drone de un pueblo rodeado de campos",
+      imageCaption: "Imagen aérea capturada por Sky Solutions",
       agriculture: {
         title: "Agricultura",
         description: "Monitoreo de cultivos, análisis de suelos y optimización de recursos agrícolas",
@@ -670,6 +672,8 @@ const translations = {
     services: {
       title: "Our Services",
       description: "We offer specialized drone solutions for different industrial sectors",
+      imageAlt: "Drone aerial view of a town surrounded by farmland",
+      imageCaption: "Aerial image captured by Sky Solutions",
       agriculture: {
         title: "Agriculture",
         description: "Crop monitoring, soil analysis and agricultural resource optimization",
