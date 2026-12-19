@@ -22,7 +22,21 @@ export const metadata: Metadata = {
     siteName: 'Sky Solutions',
     locale: 'es_AR',
     type: 'website',
-  }
+    images: [
+      {
+        url: 'https://skysolutions.com.ar/og-default.jpg',
+        width: 1200,
+        height: 630,
+        alt: 'Vista aérea con drone de un pueblo y su laguna en el sur de Córdoba — Sky Solutions',
+      },
+    ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Sky Solutions | Data-driven precision',
+    description: 'Soluciones profesionales con drones para agricultura, inspecciones, topografía y más.',
+    images: ['https://skysolutions.com.ar/og-default.jpg'],
+  },
 }
 
 export default function RootLayout({
