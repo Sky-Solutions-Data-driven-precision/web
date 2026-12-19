@@ -4,7 +4,7 @@ import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
-import { Calendar, User, Clock, ArrowLeft, Share2, BookOpen, Tag } from "lucide-react"
+import { Calendar, User, Clock, ArrowLeft, ArrowRight, Share2, BookOpen, Tag } from "lucide-react"
 import { useTranslations } from "@/hooks/use-translations"
 import { Newsletter } from "@/components/newsletter"
 
@@ -24,20 +24,25 @@ interface BlogPost {
   imageCredit?: string
 }
 
+export interface RelatedPost {
+  slug: string
+  title: string
+  excerpt: string
+  category: string
+  readTime: string
+  image?: string
+}
+
 interface BlogPostClientProps {
   post: BlogPost
   processedContent: string
   headings: { id: string; title: string }[]
   jsonLd: any
+  relatedPosts: RelatedPost[]
 }
 
-export default function BlogPostClient({ post, processedContent, headings, jsonLd }: BlogPostClientProps) {
+export default function BlogPostClient({ post, processedContent, headings, jsonLd, relatedPosts }: BlogPostClientProps) {
   const { t } = useTranslations()
-  
-  const relatedPosts = [
-    // Posts relacionados se pueden generar dinámicamente o dejar vacío
-    // Para futuras versiones: implementar lógica para encontrar posts relacionados por tags/categoría
-  ]
 
   // Función para compartir el artículo
   const handleShare = async () => {
@@ -268,18 +273,34 @@ export default function BlogPostClient({ post, processedContent, headings, jsonL
 
                 <div className="grid md:grid-cols-3 gap-6">
                   {relatedPosts.map((relatedPost) => (
-                    <Card key={relatedPost.id} className="hover:shadow-lg transition-shadow">
-                      <CardHeader>
-                        <Badge variant="outline" className="w-fit">
-                          {relatedPost.category}
-                        </Badge>
-                        <CardTitle className="text-lg">{relatedPost.title}</CardTitle>
-                        <CardDescription>{relatedPost.readTime} {t('blog.post.readTime')}</CardDescription>
+                    <Card key={relatedPost.slug} className="overflow-hidden hover:shadow-lg transition-shadow group flex flex-col">
+                      <Link href={`/blog/${relatedPost.slug}`} className="block aspect-video bg-muted overflow-hidden">
+                        {relatedPost.image && (
+                          <img
+                            src={relatedPost.image}
+                            alt={relatedPost.title}
+                            loading="lazy"
+                            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                          />
+                        )}
+                      </Link>
+                      <CardHeader className="flex-1">
+                        <div className="flex items-center justify-between gap-2 mb-2">
+                          <Badge variant="outline" className="w-fit">
+                            {relatedPost.category}
+                          </Badge>
+                          <span className="text-xs text-muted-foreground whitespace-nowrap">{relatedPost.readTime}</span>
+                        </div>
+                        <CardTitle className="text-lg group-hover:text-primary transition-colors">
+                          <Link href={`/blog/${relatedPost.slug}`}>{relatedPost.title}</Link>
+                        </CardTitle>
+                        <CardDescription className="line-clamp-3">{relatedPost.excerpt}</CardDescription>
                       </CardHeader>
                       <CardContent>
-                        <Link href={`/blog/${relatedPost.id}`}>
-                          <Button variant="outline" size="sm" className="w-full bg-transparent">
+                        <Link href={`/blog/${relatedPost.slug}`}>
+                          <Button variant="outline" size="sm" className="w-full bg-transparent group-hover:bg-primary group-hover:text-primary-foreground transition-colors">
                             {t('blog.post.readArticle')}
+                            <ArrowRight className="ml-2 h-3 w-3" />
                           </Button>
                         </Link>
                       </CardContent>

@@ -4,7 +4,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Badge } from "@/components/ui/badge"
 import { Calendar, User, Clock, ArrowLeft, Share2, BookOpen, Tag } from "lucide-react"
 import { getBlogSlugs } from "@/lib/blog-data"
-import { getPostBySlug } from "@/lib/blog"
+import { getAllPosts, getPostBySlug, type BlogPost } from "@/lib/blog"
 import { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import BlogPostClient from './blog-post-client'
@@ -123,6 +123,33 @@ export async function generateMetadata({ params }: { params: { slug: string } })
   }
 }
 
+// Artículos relacionados: puntúa por categoría compartida y etiquetas en común;
+// desempata por fecha (más reciente primero). Solo incluye posts publicados.
+// Si no hay suficientes coincidencias, completa con los más recientes.
+function getRelatedPosts(post: BlogPost, limit: number) {
+  const normalize = (tag: string) => tag.trim().toLowerCase()
+  const postTags = new Set((post.tags ?? []).map(normalize))
+
+  return getAllPosts()
+    .filter((candidate) => candidate.slug !== post.slug)
+    .map((candidate) => {
+      const sharedTags = (candidate.tags ?? []).filter((tag) => postTags.has(normalize(tag))).length
+      const sameCategory = candidate.category === post.category ? 2 : 0
+      return { candidate, score: sharedTags + sameCategory }
+    })
+    // Sin coincidencias, completa con los más recientes (score 0)
+    .sort((a, b) => b.score - a.score || (a.candidate.date < b.candidate.date ? 1 : -1))
+    .slice(0, limit)
+    .map(({ candidate }) => ({
+      slug: candidate.slug,
+      title: candidate.title,
+      excerpt: candidate.excerpt,
+      category: candidate.category,
+      readTime: candidate.readTime,
+      image: candidate.image,
+    }))
+}
+
 export default function BlogPostPage({ params }: { params: { slug: string } }) {
   // Intentar cargar desde Markdown
   const post = getPostBySlug(params.slug)
@@ -138,10 +165,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
   // ✨ NUEVO: Extraer headings para el índice
   const headings = extractHeadings(processedContent)
 
-  const relatedPosts = [
-    // Posts relacionados se pueden generar dinámicamente o dejar vacío
-    // Para futuras versiones: implementar lógica para encontrar posts relacionados por tags/categoría
-  ]
+  const relatedPosts = getRelatedPosts(post, 3)
 
   // ✨ JSON-LD structured data para SEO
   const jsonLd = {
@@ -181,6 +205,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
       processedContent={processedContent}
       headings={headings}
       jsonLd={jsonLd}
+      relatedPosts={relatedPosts}
     />
   )
 }
