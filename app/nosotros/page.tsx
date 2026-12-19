@@ -51,9 +51,11 @@ export default function NosotrosPage() {
               <p className="text-lg text-muted-foreground leading-relaxed mb-4">
                 {t("aboutPage.leadership.content")}
               </p>
-              <p className="text-muted-foreground leading-relaxed mb-4">
-                {t("aboutPage.leadership.bio")}
-              </p>
+              {t("aboutPage.leadership.bio").split("\n\n").map((paragraph: string, i: number) => (
+                <p key={i} className="text-muted-foreground leading-relaxed mb-4">
+                  {paragraph}
+                </p>
+              ))}
               <Link
                 href="/servicios/compliance"
                 className="inline-flex items-center gap-1.5 text-primary font-medium hover:underline"
