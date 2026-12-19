@@ -202,6 +202,12 @@ export default function BlogPostClient({ post, processedContent, headings, jsonL
                       </div>
                     </CardHeader>
                   </Card>
+
+                  {/* AI disclaimer */}
+                  <aside className="mt-6 rounded-lg border bg-muted/40 p-4 text-sm text-muted-foreground">
+                    <p className="font-semibold text-foreground mb-1">{t('blog.post.aiDisclaimerTitle')}</p>
+                    <p>{t('blog.post.aiDisclaimer')}</p>
+                  </aside>
                 </article>
 
                 {/* Sidebar */}

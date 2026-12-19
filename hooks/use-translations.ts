@@ -219,6 +219,9 @@ const translations = {
         share: "Compartir",
         tags: "Tags:",
         tableOfContents: "Contenido",
+        aiDisclaimerTitle: "Sobre este artículo",
+        aiDisclaimer:
+          "Para escribir los artículos del blog usamos herramientas de inteligencia artificial que nos ayudan con la redacción y con la búsqueda de fuentes confiables. Contrastamos el contenido con las fuentes citadas en cada nota y priorizamos la normativa oficial. Es información general: no reemplaza el asesoramiento profesional ni la consulta con la ANAC u otros organismos.",
         interested: "¿Interesado en",
         consultDescription: "Contáctanos para una consulta gratuita sobre cómo implementar estas tecnologías.",
         freeConsult: "Consulta Gratuita",
@@ -864,6 +867,9 @@ const translations = {
         share: "Share",
         tags: "Tags:",
         tableOfContents: "Contents",
+        aiDisclaimerTitle: "About this article",
+        aiDisclaimer:
+          "We use artificial intelligence tools to help us write blog articles and find reliable sources. We check the content against the sources cited in each article and prioritize official regulations. This is general information and does not replace professional advice or consultation with ANAC or other authorities.",
         interested: "Interested in",
         consultDescription: "Contact us for a free consultation on how to implement these technologies.",
         freeConsult: "Free Consultation",
