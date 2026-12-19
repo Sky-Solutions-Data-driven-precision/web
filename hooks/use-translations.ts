@@ -75,6 +75,7 @@ const translations = {
       experience: "Años de Experiencia",
       certification: "Certificación ANAC",
       support: "Soporte Técnico",
+      imageAlt: "Drone de Sky Solutions volando sobre un campo en el sur de Córdoba",
       features: {
         equipment: {
           title: "Equipos de Última Generación",
@@ -347,7 +348,7 @@ const translations = {
         subtitle: "Innovación y precisión al servicio de tus proyectos"
       },
       image: {
-        alt: "Equipo Sky Solutions trabajando con drones"
+        alt: "Piloto de Sky Solutions operando un drone junto a la camioneta en el campo"
       },
       whoWeAre: {
         title: "Quiénes Somos",
@@ -361,6 +362,7 @@ const translations = {
       },
       specialization: {
         title: "Nuestra Especialización",
+        imageAlt: "Piloto operando el radiocontrol de un drone durante un relevamiento a campo",
         paragraph1: "Nos especializamos en el manejo de datos relevados por drones, ofreciendo business intelligence e interpretación de datos para optimizar recursos y ampliar márgenes de utilidad. Transformamos información aérea en decisiones estratégicas para tu proyecto.",
         paragraph2: "Nuestra especialización radica en relevamiento y manejo de datos científicos, arqueológicos, geológicos y geográficos. Sin embargo, también en nuestro abanico de servicios ponemos toda nuestra experiencia a disposición del relevamiento e interpretación de datos en sectores como industria, eólico, agropecuario, entre otros."
       },
@@ -716,6 +718,7 @@ const translations = {
       experience: "Years of Experience",
       certification: "ANAC Certification",
       support: "Technical Support",
+      imageAlt: "Sky Solutions drone flying over a field in southern Córdoba",
       features: {
         equipment: {
           title: "Latest Generation Equipment",
@@ -988,7 +991,7 @@ const translations = {
         subtitle: "Innovation and precision at the service of your projects"
       },
       image: {
-        alt: "Sky Solutions team working with drones"
+        alt: "Sky Solutions pilot operating a drone next to the pickup truck in the field"
       },
       whoWeAre: {
         title: "Who We Are",
@@ -1002,6 +1005,7 @@ const translations = {
       },
       specialization: {
         title: "Our Specialization",
+        imageAlt: "Pilot operating a drone remote controller during a field survey",
         paragraph1: "We specialize in managing data collected by drones, offering business intelligence and data interpretation to optimize resources and expand profit margins. We transform aerial information into strategic decisions for your project.",
         paragraph2: "Our specialization lies in surveying and managing scientific, archaeological, geological and geographic data. However, in our range of services we put all our experience at the disposal of data collection and interpretation in sectors such as industry, wind energy, agriculture, among others."
       },

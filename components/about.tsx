@@ -1,5 +1,6 @@
 "use client"
 
+import Image from "next/image"
 import { Card, CardContent } from "@/components/ui/card"
 import { CheckCircle, Award, Users, Zap } from "lucide-react"
 import { useTranslations } from "@/hooks/use-translations"
@@ -41,19 +42,28 @@ export function About() {
           </div>
 
           <div className="relative">
-            <Card className="p-8">
-              <CardContent className="space-y-6">
+            <div className="relative aspect-[4/5] w-full max-w-md mx-auto lg:ml-auto rounded-2xl overflow-hidden shadow-xl">
+              <Image
+                src="/images/propias/dron-vuelo-campo.jpg"
+                alt={t("about.imageAlt")}
+                fill
+                sizes="(min-width: 1024px) 448px, 100vw"
+                className="object-cover"
+              />
+            </div>
+            <Card className="relative -mt-16 mx-4 sm:mx-auto sm:max-w-sm lg:absolute lg:-bottom-8 lg:-left-4 lg:mt-0 lg:mx-0 shadow-lg">
+              <CardContent className="grid grid-cols-3 gap-4 p-6">
                 <div className="text-center">
-                  <div className="text-4xl font-bold text-primary mb-2">8+</div>
-                  <div className="text-muted-foreground">{t("about.experience")}</div>
+                  <div className="text-2xl font-bold text-primary mb-1">8+</div>
+                  <div className="text-xs text-muted-foreground">{t("about.experience")}</div>
                 </div>
                 <div className="text-center">
-                  <div className="text-4xl font-bold text-primary mb-2">ANAC</div>
-                  <div className="text-muted-foreground">{t("about.certification")}</div>
+                  <div className="text-2xl font-bold text-primary mb-1">ANAC</div>
+                  <div className="text-xs text-muted-foreground">{t("about.certification")}</div>
                 </div>
                 <div className="text-center">
-                  <div className="text-4xl font-bold text-primary mb-2">24/7</div>
-                  <div className="text-muted-foreground">{t("about.support")}</div>
+                  <div className="text-2xl font-bold text-primary mb-1">24/7</div>
+                  <div className="text-xs text-muted-foreground">{t("about.support")}</div>
                 </div>
               </CardContent>
             </Card>

@@ -20,10 +20,11 @@ export default function NosotrosPage() {
         {/* Imagen principal */}
         <div className="relative w-full h-[400px] rounded-lg overflow-hidden mb-16">
           <Image
-            src="/images/drone-work-horizontal.jpg"
+            src="/images/propias/operador-camioneta-campo.jpg"
             alt={t("aboutPage.image.alt")}
             fill
-            className="object-cover"
+            sizes="(min-width: 1152px) 1152px, 100vw"
+            className="object-cover object-[70%_50%]"
             priority
           />
         </div>
@@ -61,14 +62,25 @@ export default function NosotrosPage() {
           </section>
 
           {/* Nuestra Especialización */}
-          <section className="bg-muted/50 rounded-lg p-8">
-            <h2 className="text-3xl font-bold mb-6">{t("aboutPage.specialization.title")}</h2>
-            <p className="text-lg text-muted-foreground leading-relaxed mb-4">
-              {t("aboutPage.specialization.paragraph1")}
-            </p>
-            <p className="text-lg text-muted-foreground leading-relaxed">
-              {t("aboutPage.specialization.paragraph2")}
-            </p>
+          <section className="bg-muted/50 rounded-lg p-8 grid md:grid-cols-[1fr_280px] lg:grid-cols-[1fr_340px] gap-8 items-center">
+            <div>
+              <h2 className="text-3xl font-bold mb-6">{t("aboutPage.specialization.title")}</h2>
+              <p className="text-lg text-muted-foreground leading-relaxed mb-4">
+                {t("aboutPage.specialization.paragraph1")}
+              </p>
+              <p className="text-lg text-muted-foreground leading-relaxed">
+                {t("aboutPage.specialization.paragraph2")}
+              </p>
+            </div>
+            <div className="relative aspect-[4/5] w-full max-w-sm mx-auto rounded-lg overflow-hidden shadow-md">
+              <Image
+                src="/images/propias/operador-control-dron.jpg"
+                alt={t("aboutPage.specialization.imageAlt")}
+                fill
+                sizes="(min-width: 1024px) 340px, (min-width: 768px) 280px, 100vw"
+                className="object-cover"
+              />
+            </div>
           </section>
 
           {/* Certificaciones */}
