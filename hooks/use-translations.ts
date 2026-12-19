@@ -363,6 +363,7 @@ const translations = {
         title: "Quién lidera el equipo",
         role: "Fundador · Piloto RPA certificado ANAC · Responsable operacional",
         content: "Sky Solutions es un equipo liderado por Patricio Pantaleo, piloto de RPA certificado por ANAC y responsable operacional de la empresa. Cada proyecto cuenta con su supervisión directa, desde la planificación hasta la entrega de los datos.",
+        bio: "Se formó en Humanidades en Río Cuarto (Córdoba) y realizó posgrados en España sobre gestión de archivos, metadatos e inteligencia artificial. Desarrolló proyectos de distinta índole orientados al desarrollo regional y se especializó en datos y comunicación científica, trabajando junto a universidades, repositorios y editoriales de Latinoamérica y España. Es director de Paideia Publishing Services, LLC, sponsor de Crossref para Latinoamérica y España, desde donde acompañó la gestión de metadatos científicos en más de 100 proyectos. Lideró la creación de repositorios de preprints para la difusión temprana de investigaciones. Hoy lidera Sky Solutions, donde implementa soluciones de calidad a partir de la gestión aérea de datos aplicada.",
         cta: "Ver habilitación y servicios de compliance"
       },
       specialization: {
@@ -1011,6 +1012,7 @@ const translations = {
         title: "Who leads the team",
         role: "Founder · ANAC-certified RPA pilot · Head of operations",
         content: "Sky Solutions is a team led by Patricio Pantaleo, an ANAC-certified RPA pilot and the company's head of operations. Patricio directly supervises every project, from planning to data delivery.",
+        bio: "He trained in the Humanities in Río Cuarto (Córdoba, Argentina) and completed postgraduate studies in Spain on archive management, metadata and artificial intelligence. He has developed a range of projects aimed at regional development and specialized in data and science communication, working with universities, repositories and publishers across Latin America and Spain. He is director of Paideia Publishing Services, LLC, a Crossref sponsor for Latin America and Spain, where he has supported scholarly metadata management in more than 100 projects. He led the creation of preprint repositories for the early dissemination of research. Today he leads Sky Solutions, delivering quality solutions based on applied aerial data management.",
         cta: "See certification and compliance services"
       },
       specialization: {
